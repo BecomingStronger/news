@@ -1,0 +1,351 @@
+{
+ "schema": 1,
+ "day": "2026-12-11",
+ "verified": "2026-12-11 08:44 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "08:44",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Cyberattacks take down unemployment portals in at least 17 states",
+   "text": [
+    "Attackers hit state unemployment systems in at least 17 states, and seven states took their portals offline, according to a Labor Department call slide. Reported patterns include claims filed in the names of dead people and changes to claimants' email and bank details. Separately, the IT vendor CGI reported an incident that stopped payment systems in Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming. Officials think AI tools were used in some attacks, and a federal investigation is open."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+     "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Washington Post",
+     "headline": "Unemployment sites in more than a dozen states hit by major cyberattacks",
+     "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "ABC News",
+     "headline": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
+     "url": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "AI-Powered Cyberattacks Disrupt Unemployment Systems in At Least 17 States",
+     "url": "https://www.breitbart.com/tech/2026/12/10/ai-powered-attacks-disrupt-unemployment-systems-in-at-least-17-states/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "Breitbart's headline states \"AI-powered\" as fact, while AP says that it is not clear whether the attacks are connected at all.",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c"
+    ],
+    [
+     "The Washington Post",
+     "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/tech/2026/12/10/ai-powered-attacks-disrupt-unemployment-systems-in-at-least-17-states/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "House Intelligence calls Nvidia chip diversion to China a \"counterintelligence catastrophe\"",
+   "text": [
+    "Ranking member Jim Himes used that phrase after Nvidia CEO Jensen Huang's latest closed-door testimony, and blamed both Nvidia and the government. ABC reports that Huang answered \"I don't know\" or \"I don't recall\" 260 times. Huang said that recent reporting \"appears to confirm\" that Nvidia chips were diverted to China. A federal indictment unsealed in New York on December 8 names a company called Megaspeed in a diversion scheme, and Commerce Secretary Lutnick goes before Senate Banking next week."
+   ],
+   "frames": [
+    {
+     "outlet": "NBC News",
+     "headline": "Jensen Huang gets bipartisan criticism after his testimony as lawmakers describe ‘counterintelligence catastrophe’",
+     "url": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "ABC News",
+     "headline": "'Counterintelligence catastrophe': Republicans and Dems speak out after Jensen Huang's classified hearing",
+     "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "CBS News",
+     "headline": "Nvidia stock falls nearly 6% as Huang sits for House Intelligence Committee testimony",
+     "url": "https://www.cbsnews.com/video/nvidia-stock-falls-nearly-6-as-huang-sits-for-intelligence-committee-hearing/",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Nvidia's Jensen Huang Faces Third Capitol Hill Grilling as Intelligence Panel Probes China Chip Scandal",
+     "url": "https://www.breitbart.com/tech/2026/12/10/nvidias-jensen-huang-faces-third-capitol-hill-grilling-as-intelligence-panel-probes-china-chip-scandal/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "Left-leaning outlets quote Democrats on administration inaction. Breitbart adds that Huang resigned and was reinstated after the White House intervened, which the NBC and ABC accounts leave out.",
+   "market": {
+    "text": "[Another NVIDIA board member announced resignation or removal by December 31, 2026?](https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-byptptpt/another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026) on Polymarket: 12.5% (-2 points in 24 h, -3 in 7 d).",
+    "question": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
+    "url": "https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-byptptpt/another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
+    "venue": "Polymarket",
+    "percent": 12.5,
+    "change": "-2 points in 24 h, -3 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/video/nvidia-stock-falls-nearly-6-as-huang-sits-for-intelligence-committee-hearing/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/tech/2026/12/10/nvidias-jensen-huang-faces-third-capitol-hill-grilling-as-intelligence-panel-probes-china-chip-scandal/"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Gadi Eisenkot sworn in as Israel's prime minister",
+   "text": [
+    "The Knesset approved Eisenkot's government 58-50. It is a minority government: Ra'am backs it from outside, and United Torah Judaism joined after it broke with Netanyahu. Lieberman takes defense and Lapid takes foreign affairs. Eisenkot promised a state commission of inquiry into October 7 and opposes formal annexation of the West Bank."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+     "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+     "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Axios",
+     "headline": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+     "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "National Review",
+     "headline": "Gadi Eisenkot’s Fragile Government in Israel",
+     "url": "https://www.nationalreview.com/article/gadi-eisenkot-s-fragile-government-in-israel",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Gadi Eisenkot Becomes Israel's Prime Minister — Netanyahu Vows to Topple 'Evil and Dangerous' Government",
+     "url": "https://www.breitbart.com/politics/2026/12/10/gadi-eisenkot-becomes-israels-prime-minister-netanyahu-vows-to-topple-evil-and-dangerous-government/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "High",
+   "divergence_text": "Right-leaning outlets frame the government by its dependence on Arab parties and quote Netanyahu at length. Center and left outlets frame it by the cabinet and its policy positions.",
+   "market": {
+    "text": "[Gadi Eisenkot announced resignation or removal by June 30, 2027?](https://polymarket.com/event/gadi-eisenkot-announced-resignation-or-removal-as-prime-minister-of-israel-by/gadi-eisenkot-announced-resignation-or-removal-by-june-30-2027) on Polymarket: 12.5% (a new market: no change data yet).",
+    "question": "Gadi Eisenkot announced resignation or removal by June 30, 2027?",
+    "url": "https://polymarket.com/event/gadi-eisenkot-announced-resignation-or-removal-as-prime-minister-of-israel-by/gadi-eisenkot-announced-resignation-or-removal-by-june-30-2027",
+    "venue": "Polymarket",
+    "percent": 12.5,
+    "change": "a new market: no change data yet",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The outlets do not agree on the seat count. National Review gives 59 members and Breitbart a nominal 54. The 58-50 confidence vote is the only figure that all accounts share."
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+    ],
+    [
+     "National Review",
+     "https://www.nationalreview.com/article/gadi-eisenkot-s-fragile-government-in-israel"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/10/gadi-eisenkot-becomes-israels-prime-minister-netanyahu-vows-to-topple-evil-and-dangerous-government/"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "House passes a fourth Iran war powers resolution, 213-208",
+   "text": [
+    "Four Republicans voted yes: Davidson, Fitzpatrick, Massie and Mace. The resolution goes to the Senate, and the White House opposes it on Article II grounds. It is the first such vote since the November 3 midterms."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Congress passes Iran War Powers Resolution by March 31, 2027?](https://polymarket.com/event/congress-passes-iran-war-powers-resolution-by/congress-passes-iran-war-powers-resolution-by-march-31-2027) on Polymarket: 68.5% (-4.5 points in 24 h, +3.5 in 7 d). Thin market.",
+    "question": "Congress passes Iran War Powers Resolution by March 31, 2027?",
+    "url": "https://polymarket.com/event/congress-passes-iran-war-powers-resolution-by/congress-passes-iran-war-powers-resolution-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 68.5,
+    "change": "-4.5 points in 24 h, +3.5 in 7 d",
+    "thin": true
+   },
+   "notes": [],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/10/house-votes-end-iran-war-no-new-gop-support/"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Car bomb in central Kyiv kills at least four",
+   "text": [
+    "A blast on Velyka Zhytomyrska Street, in an area with embassies and restaurants, killed at least four people. Prosecutors treat it as a terrorist act. The city issued a top-level air raid alert shortly after the blast. Russia also hit Kyiv and Dnipro with ballistic missiles, and four other regions, according to President Zelensky."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire agreement by January 31, 2027?](https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by/russia-x-ukraine-ceasefire-agreement-by-january-31-2027) on Polymarket: 12.5% (+1 points in 24 h, -1 in 7 d).",
+    "question": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by/russia-x-ukraine-ceasefire-agreement-by-january-31-2027",
+    "venue": "Polymarket",
+    "percent": 12.5,
+    "change": "+1 points in 24 h, -1 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
+    ],
+    [
+     "New York Post",
+     "https://nypost.com/2026/12/11/world-news/ukraine-capital-kyiv-rocked-by-deadly-car-explosion-mayor-says/"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Kansas unemployment portal is down after a cyberattack.",
+   "text": "The Kansas Department of Labor disabled public access on Tuesday and gave no restoration timeline as of Thursday. Kansans cannot file claims or appeals until it returns.",
+   "sources": [
+    [
+     "KCUR",
+     "https://www.kcur.org/2026-12-10/kansas-unemployment-portal-down-after-cyberattack-delaying-applications-and-appeals"
+    ]
+   ]
+  },
+  {
+   "headline": "KC plans large state incentive zones for stadiums and downtown apartments.",
+   "text": "The city can vote as soon as next week to draw two new MODESA zones and expand the Power & Light zone; the Current seeks tax redirections for a $235 million CPKC Stadium expansion. Kansas City Public Schools asked officials to halt at least one zone.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/10/kc-is-creating-sprawling-state-incentive-zones-to-subsidize-stadiums-downtown-apartments/"
+    ]
+   ]
+  },
+  {
+   "headline": "KCPD chief finalists meet the public on Monday.",
+   "text": "The two finalists are Joseph F. McHale and Doug A. Niemeier. The forum is Monday, December 14, at 6:00 p.m. at MCC Penn Valley; questions are due today at noon, and the board interviews them December 15.",
+   "sources": [
+    [
+     "Northeast News",
+     "https://northeastnews.net/pages/public-forum-announced-to-introduce-police-chief-candidates/"
+    ]
+   ]
+  },
+  {
+   "headline": "Streetcar derailed after a semi ran a red light.",
+   "text": "The crash was at MLK Blvd and Brookside Blvd. The City Council gave the Streetcar Authority power to call the towing contractor directly when a car blocks the tracks.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri/kansas-city/kc-streetcar-asks-drivers-to-pay-attention-following-crash-and-derailment"
+    ]
+   ]
+  },
+  {
+   "headline": "Missouri declined a grace period for Medicaid work requirements.",
+   "text": "The state estimates that the option could have helped up to 29,676 Missourians. Expansion adults 19 to 64 must show 80 hours a month of work or other activity from January 1.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/11/missouri-turns-down-grace-period-for-medicaid-work-requirements/"
+    ]
+   ]
+  },
+  {
+   "headline": "KCKPD links a rise in police shootings to unmet mental health needs.",
+   "text": "KCK police fatally shot four people in 2026, the most in a decade; the chief is adding a second crisis intervention officer and will require crisis certification for all recruits.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/11/after-outcry-kckpd-says-unmet-mental-health-needs-led-to-more-officer-involved-shootings/"
+    ]
+   ]
+  }
+ ]
+}
