@@ -1,0 +1,305 @@
+{
+ "schema": 1,
+ "day": "2026-12-12",
+ "verified": "2026-12-12 07:38 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:38",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Gunman kills one person in a targeted attack on a Milwaukee mosque",
+   "text": [
+    "Police say a 19-year-old carried out a \"targeted attack\" on the Muslim community. He fatally shot one person and wounded another in a parking lot outside the Milwaukee Islamic Dawah Center, and then an observer shot him, and he died. Police Chief Jeffrey Norman said that the suspect had \"multiple firearms including rifles, magazines and ballistic armor with a swastika on it.\" A document apparently written by the suspect, obtained by AP, contains race-based grievances and says that he planned the attack for months. A family member identified the dead victim to ABC as David Alston, 21, who provided security for the center."
+   ],
+   "frames": [
+    {
+     "outlet": "The Hill",
+     "headline": "19 year-old’s deadly shooting at Milwaukee mosque was ‘targeted attack,’ police say",
+     "url": "https://thehill.com/homenews/state-watch/6275737-1-killed-in-milwaukee-islamic-center-shooting-another-victim-injured/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "ABC News",
+     "headline": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+     "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Police Chief: Milwaukee Mosque Attacker a 19-Year-Old with Numerous Guns, Swastika on Bullet-Proof Vest",
+     "url": "https://www.breitbart.com/2nd-amendment/2026/12/11/police-chief-milwaukee-mosque-attacker-a-19-year-old-with-numerous-guns-swastika-on-bullet-proof-vest/",
+     "lean": "Right"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "19-year-old man kills 1 and injures another in a 'targeted attack' at a Milwaukee mosque, police say",
+     "url": "https://www.washingtontimes.com/news/2026/dec/11/shooting-milwaukee-mosque-leaves-two-dead-including-suspected-shooter/",
+     "lean": "Lean Right"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "Three of the four use the police phrase \"targeted attack\", and Breitbart's text says that police \"indicate the attack was targeted.\" Breitbart leads with the weapons and the swastika and leaves out the content of the document, and the accounts differ on who shot the attacker: ABC says an armed person who saw the shooting and is affiliated with the mosque, Breitbart relays a local report of an armed security guard.",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/state-watch/6275737-1-killed-in-milwaukee-islamic-center-shooting-another-victim-injured/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/2nd-amendment/2026/12/11/police-chief-milwaukee-mosque-attacker-a-19-year-old-with-numerous-guns-swastika-on-bullet-proof-vest/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Trump says Putin agreed to two holiday ceasefires and a prisoner swap",
+   "text": [
+    "Trump posted that Putin agreed to ceasefires from 31 December to 2 January and from 6 to 8 January, and that dates of 24 to 26 December are \"being considered by both sides.\" The swap is 3,404 prisoners, 1,702 from each country, and Putin aide Yuri Ushakov said that the prisoners return on December 15-16. The Kremlin says Putin proposed the ceasefires. Zelensky said Ukraine supports the US proposal but, per the BBC, stopped short of confirming that it was agreed."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+     "url": "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Bloomberg",
+     "headline": "Putin, Zelenskyy Back Trump ‘Holiday Ceasefire’ Plan After Calls",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Daily Wire",
+     "headline": "Putin Agrees To Holiday Ceasefires In Call With Trump",
+     "url": "https://www.dailywire.com/news/putin-agrees-to-holiday-ceasefires-in-call-with-trump",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The Daily Wire headline states the agreement as fact, and its text notes that Kyiv has yet to confirm. AP attributes the agreement to Trump and calls it \"a modest step forward\", and Bloomberg says that it is unclear whether the two sides agreed to the same dates.",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by December 31, 2026?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-december-31-2026) on Polymarket: 4.1% (+2.9 points in 24 h, +1.5 in 7 d).",
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-december-31-2026",
+    "venue": "Polymarket",
+    "percent": 4.1,
+    "change": "+2.9 points in 24 h, +1.5 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The market moved only 3.5 points on the news. My reading: traders do not treat short holiday pauses as the ceasefire that this market asks about, so do not read the headlines as the start of an end to the war."
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc"
+    ],
+    [
+     "Bloomberg",
+     "https://www.bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call"
+    ],
+    [
+     "The Daily Wire",
+     "https://www.dailywire.com/news/putin-agrees-to-holiday-ceasefires-in-call-with-trump"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Appeals court rules that the Pentagon cannot punish Sen. Mark Kelly over his video",
+   "text": [
+    "A divided appeals court upheld the lower court's order that blocks the Pentagon from enforcing Kelly's punishment while his lawsuit continues. The court called the Pentagon's actions \"incompatible with the First Amendment.\" The video, from November 2025, told troops \"You can refuse illegal orders\", and Hegseth censured Kelly on Jan. 5 and ordered a review of his retirement pay. Hegseth replied: \"See you at the Supreme Court. Sedition is sedition.\""
+   ],
+   "frames": [
+    {
+     "outlet": "The Hill",
+     "headline": "Kelly’s big victory: Court rules Pentagon can’t punish senator over video",
+     "url": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
+     "url": "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Washington Post",
+     "headline": "Pentagon can’t punish Sen. Kelly for message to troops, appeals court rules",
+     "url": "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Hegseth Vows Supreme Court Appeal over Mark Kelly: 'Sedition Is Sedition'",
+     "url": "https://www.breitbart.com/national-security/2026/12/11/hegseth-vows-supreme-court-appeal-mark-kelly-sedition/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "Breitbart heads with Hegseth's reply, stresses that the ruling is preliminary and quotes the dissent. AP and The Hill lead with Kelly's win, and AP adds that Trump called the lawmakers' conduct sedition \"punishable by DEATH.\"",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/national-security/2026/12/11/hegseth-vows-supreme-court-appeal-mark-kelly-sedition/"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Maryland declares a state of emergency over cyberattacks on state systems",
+   "text": [
+    "Gov. Wes Moore is the first governor to declare an emergency over the attacks, which lets Maryland adopt rules immediately and use National Guard cyber specialists. Officials say at least 17 states were affected, and the attacks are believed to have been assisted by AI tools. Trump directed that states that receive certain federal grants follow basic cybersecurity protocols, and the Labor Department says it leads a federal criminal investigation."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/11/maryland-becomes-1st-state-declare-emergency-cyberattacks-targeting/"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Gadi Eisenkot's minority government wins its confidence vote",
+   "text": [
+    "Eisenkot's coalition won a Knesset confidence vote by 58 votes to 50, and the BBC calls him the first Mizrahi prime minister. Trump congratulated him and invited him to the White House, with no date set. Netanyahu called a Saturday night rally in Tel Aviv and vowed to \"fight to bring down\" the new government."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Gadi Eisenkot announced resignation or removal by June 30, 2027?](https://polymarket.com/event/gadi-eisenkot-announced-resignation-or-removal-as-prime-minister-of-israel-by/gadi-eisenkot-announced-resignation-or-removal-by-june-30-2027) on Polymarket: 11.5% (-1 point in 24 h).",
+    "question": "Gadi Eisenkot announced resignation or removal by June 30, 2027?",
+    "url": "https://polymarket.com/event/gadi-eisenkot-announced-resignation-or-removal-as-prime-minister-of-israel-by/gadi-eisenkot-announced-resignation-or-removal-by-june-30-2027",
+    "venue": "Polymarket",
+    "percent": 11.5,
+    "change": "-1 point in 24 h",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/11/netanyahu-calls-for-mass-protest-to-save-our-country-vows-to-bring-down-gadi-eisenkots-government/"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Police board names two finalists for KCPD chief.",
+   "text": "The finalists to replace retiring Chief Stacey Graves are Doug Niemeier, a KCPD deputy chief, and Joseph McHale, a deputy chief in Knoxville, Tennessee. Residents can meet both on Monday, December 14, at the MCC Penn Valley Campus Education Center; doors open at 5:15 p.m.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri/kansas-city/kansas-city-mayor-shares-vision-for-next-police-chief-as-finalists-are-announced"
+    ]
+   ]
+  },
+  {
+   "headline": "Jackson County's proposed budget cuts one-fifth of the general fund.",
+   "text": "County Executive Phil LeVota's proposed 2027 budget cuts the fund that pays for corrections, courts and elections, and The Pitch says that hundreds of pages are missing from it. A new Legislature takes office on January 1 and must approve a budget by January 31, 2027.",
+   "sources": [
+    [
+     "The Pitch",
+     "https://www.thepitchkc.com/jackson-county-is-hurtling-toward-another-budget-crisis/"
+    ]
+   ]
+  },
+  {
+   "headline": "KCK police link a high count of fatal shootings to mental health needs.",
+   "text": "Kansas City, Kansas, officers have fatally shot four people so far in 2026, more than in any other year of the past decade, per department data. The department adds a second crisis intervention officer and will certify all officers in crisis intervention before they leave the academy.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/11/after-outcry-kckpd-says-unmet-mental-health-needs-led-to-more-officer-involved-shootings/"
+    ]
+   ]
+  },
+  {
+   "headline": "Osawatomie council takes public comment on a data center.",
+   "text": "The 300-acre \"Project Catalyst\" campus would sit across the street from Osawatomie State Hospital, and the council could approve the rezoning as early as December 15. Sign-up for public comment closes at noon on Monday, December 14.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/miami-county/special-meeting-called-dec-15-for-discussion-of-osawatomie-data-center"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas task force recommends a one-year extension of the school finance formula.",
+   "text": "The Education Funding Task Force passed 13 recommendations, including a 4-year phase-in of special education funding. The current formula expires next July 1, and lawmakers return to Topeka on January 11.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/12/ks-education-funding-task-force-makes-recommendations-special-education-funding-other-items/"
+    ]
+   ]
+  },
+  {
+   "headline": "Missouri spends nearly $74 million to change how children learn to read.",
+   "text": "The Read, Lead, Exceed effort gives about 70 schools intensive support, and the state has trained nearly 15,000 teachers.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/11/how-missouri-is-spending-74-million-to-change-the-way-children-learn-to-read/"
+    ]
+   ]
+  }
+ ]
+}
