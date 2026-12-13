@@ -1,0 +1,301 @@
+{
+ "schema": 1,
+ "day": "2026-12-13",
+ "verified": "2026-12-13 07:38 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:38",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Explosions destroy an explosives factory in Serbia",
+   "text": [
+    "Blasts at an explosives factory in Baric killed at least 13 people and injured about 1,700 others, according to AP. The first blast came around 3:40 a.m. Al Jazeera gives at least 1,772 injured and reports three days of national mourning. Authorities have not ruled out sabotage, and organised crime prosecutors are investigating."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Here’s what to know about the deadly blasts at a Serbian explosives factory",
+     "url": "https://apnews.com/article/serbia-explosion-baric-what-to-know-ef9bfc916447106c3e0c51f2b53d9759",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Serbia mourns as factory explosions death toll rises to 13",
+     "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Blast Destroys Serbian Explosives Factory, Killing 11",
+     "url": "https://www.newsmax.com/newsfront/serbia-explosive-blast/2026/12/12/id/1279349",
+     "lean": "Right"
+    },
+    {
+     "outlet": "BBC",
+     "headline": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+     "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+     "lean": "Center"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "The outlets differ on the count (11 in the Newsmax headline, 13 at AP and Al Jazeera) because they published at different hours, and only Al Jazeera puts the blast next to recent sabotage in Europe that officials blamed on Russia, as background.",
+   "market": null,
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "Al Jazeera mentions a separate Serbian case over an explosives and drone smuggling attempt from Russia. The page does not connect that case to this blast. A reader who sees \"sabotage\" and \"Russia\" in one article can join the two, but no source does."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/serbia-explosion-baric-what-to-know-ef9bfc916447106c3e0c51f2b53d9759"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    ],
+    [
+     "Newsmax",
+     "https://www.newsmax.com/newsfront/serbia-explosive-blast/2026/12/12/id/1279349"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Trump hosts the G20 in Miami, with a Xi dinner and Putin by video",
+   "text": [
+    "Trump will host Xi Jinping for a bilateral dinner after the G20 summit at Trump National Doral Miami, The Hill reports. AP says it is their fourth face-to-face meeting this year, that a US official called a comprehensive trade agreement with Beijing not feasible, and that Trump is expected to sign a trade deal with Vietnam and meet Erdogan. The US-China trade truce runs out on Jan. 10, according to AP. The Guardian reports that Putin will join by video link, citing the Kremlin."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam",
+     "url": "https://apnews.com/article/g20-summit-trump-xi-trade-erdogan-vietnam-c69daa5a7724b84904df5d577ee09a58",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Trump to host Xi for bilateral dinner after G20",
+     "url": "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+     "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+     "lean": "Left"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "Vance declares 'era of globalism is over,' challenges CEOs to put American workers first",
+     "url": "https://www.foxnews.com/politics/vance-declares-era-globalism-over-challenges-ceos-put-american-workers-first",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "AP and The Hill write a schedule story. The Guardian's headline calls Trump \"embattled\" in its URL and stresses the lack of trade deals, and Fox leads with a Vance speech line about globalism, not with the summit.",
+   "market": {
+    "text": "[Will Sergey Lavrov represent Russia at the G20 Summit?](https://polymarket.com/event/who-will-represent-russia-at-the-g20-summit/russia-g20-representative-lavrov) on Polymarket: >99% (+1.2 points in 24 h, +3 in 7 d).",
+    "question": "",
+    "url": "",
+    "venue": "",
+    "percent": null,
+    "change": "",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "AP expects Trump to sign a trade deal with Vietnam at the summit. The Polymarket market [U.S. agrees to a new trade deal with \"Vietnam\" before 2027?](https://polymarket.com/event/which-countries-will-trump-make-new-trade-deals-with-before-2027-921/us-agrees-to-a-new-trade-deal-with-vietnam-before-2027) trades at 4.5%. The two cannot both be right by Jan. 1: watch which one is."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/g20-summit-trump-xi-trade-erdogan-vietnam-c69daa5a7724b84904df5d577ee09a58"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Rallies across the US for Liang Jie Cai, the chef killed after a subway attack",
+   "text": [
+    "Liang Jie Cai, 42, died from injuries from an assault on 25 November, the BBC reports, and prosecutors are not pursuing hate-crime charges against the three minors. The Guardian reports that one defendant, who was 12 at the time, cannot be sentenced as an adult and faces a likely maximum 18-month sentence. Rallies took place on Saturday, and the family called for unity."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+     "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+     "lean": "Center"
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
+     "url": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway",
+     "url": "https://www.theguardian.com/us-news/2026/dec/12/national-protests-jacky-jie-cai-liang",
+     "lean": "Left"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack",
+     "url": "https://www.washingtontimes.com/news/2026/dec/12/nationwide-rallies-honor-jacky-liang-chinese-immigrant-killed-youths/",
+     "lean": "Lean Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The Guardian frames the juvenile sentencing law, the Washington Times leads with \"youths\" and \"brutal\", and the BBC leads with the family's call for unity. Turnout claims run from \"thousands\" (NBC) to \"hundreds of thousands\" (BBC).",
+   "market": null,
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The turnout figures differ by two orders of magnitude, and no outlet gives a count method. Treat any single number as unverified."
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/us-news/2026/dec/12/national-protests-jacky-jie-cai-liang"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Canada and India conclude trade talks",
+   "text": [
+    "Carney said tariffs would be reduced or eliminated on 95% of the goods and services traded, but the agreement has yet to be finalised and signed, the BBC reports. The two countries target C$70bn in trade by 2030 and announced a joint security task force. Ties had frozen over the 2023 killing of a Sikh separatist leader on Canadian soil."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/12/trade-talks-canada-india-conclude-cut-eliminate-tariffs-95-trade/"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Belgian Prime Minister De Wever resigns over the budget",
+   "text": [
+    "The King accepted the resignation and asked the government to stay on in a caretaker capacity, AP reports. The dispute is over how to cut 10 billion euros from the deficit by 2029, and Belgium's debt is forecast to reach 111% of its gross domestic product this year. A new coalition or new elections are both possible, the BBC says."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Belgium snap election called by December 31?](https://polymarket.com/event/belgium-snap-election-called-by-december-31) on Polymarket: 21.4% (-0.5 points in 24 h, +16.4 in 7 d).",
+    "question": "Belgium snap election called by December 31?",
+    "url": "https://polymarket.com/event/belgium-snap-election-called-by-december-31",
+    "venue": "Polymarket",
+    "percent": 21.4,
+    "change": "-0.5 points in 24 h, +16.4 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/europe/2026/12/12/belgian-prime-minister-de-wever-resigns-over-budget-deadlock/"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Jackson County heads toward another budget crisis.",
+   "text": "Interim County Executive Phil LeVota proposed a 2027 budget that slashes one-fifth of the general fund and cuts 31% of the prosecutor's office budget, but the submission is missing hundreds of pages that would tell the Legislature what he is cutting. The budget was due Nov. 15 and arrived Nov. 30. The Legislature must approve a budget by Jan. 31, 2027, and new members join on Jan. 1.",
+   "sources": [
+    [
+     "The Pitch",
+     "https://www.thepitchkc.com/jackson-county-is-hurtling-toward-another-budget-crisis/"
+    ]
+   ]
+  },
+  {
+   "headline": "Police chief finalists meet residents on Monday.",
+   "text": "The Board of Police Commissioners named two finalists, Joseph F. McHale and Doug A. Niemeier, after Chief Stacey Graves announced her retirement. The community forum is Monday, December 14, at 6:00 p.m. at Metropolitan Community College Penn Valley Campus, and the Board holds final interviews on Tuesday, Dec. 15.",
+   "sources": [
+    [
+     "Northeast News",
+     "https://northeastnews.net/pages/public-forum-announced-to-introduce-police-chief-candidates/"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas unemployment system stays offline after suspicious activity.",
+   "text": "KDOL said its cybersecurity staff discovered the activity on Monday, Dec. 7, and disabled public access on Tuesday. On Saturday the department said it does not know when the system will be back online. No new or weekly claims can be filed until it returns, and claimants will not lose benefits.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/12/kansas-unemployment-system-remains-offline-after-suspicious-activity/"
+    ]
+   ]
+  },
+  {
+   "headline": "Missouri leaders promise to stop stuffing bills.",
+   "text": "A 2024 bill that began as a single sentence banning local eviction moratoriums grew to 75 pages and amended 62 sections of state law, and the Missouri Court of Appeals upheld a ruling that struck down the entire law. Legislative leaders pledged in a joint letter to respect single-subject limits when lawmakers return next month.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/13/missouri-legislative-leaders-are-promising-to-give-up-a-favorite-shortcut/"
+    ]
+   ]
+  },
+  {
+   "headline": "East Side neighbors push for lasting change after an encampment cleanup.",
+   "text": "The site across from Ruby Jean's Garden at 29th and Wabash has been cleared after months of calls and emails to the city. Neighbors hope the cleanup marks the beginning of a longer-term effort.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/13/east-side-neighbors-push-lasting-change-after-kansas-city-encampment-cleanup/"
+    ]
+   ]
+  }
+ ]
+}
