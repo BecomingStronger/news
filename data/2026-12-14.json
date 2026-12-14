@@ -1,0 +1,291 @@
+{
+ "schema": 1,
+ "day": "2026-12-14",
+ "verified": "2026-12-14 07:38 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:38",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Iran claims a drone attack on a US-used air base in Kuwait",
+   "text": [
+    "Kuwait came under drone attack early Monday, AP reports, and Iran's state-run IRNA, citing the Revolutionary Guard, said the target was a \"radio command-and-control center for American drones supporting oil smuggling\" at the Ali Al Salem Air Base. Kuwait's Foreign Ministry called the attack a \"dangerous escalation that threatens regional security and stability.\" IRNA said the attack came after the U.S. military reportedly struck a telecommunications tower on Hengam Island late Sunday. Bloomberg says a similar strike on Kuwait a few weeks ago killed two Italians. The attack lands as Trump meets regional leaders in Florida: The Hill reports a Sunday meeting with Saudi defense minister Khalid bin Salman, and Axios reports that Trump intends to decide his next steps in the war with Iran after the new year and wants a new Israeli government in place before he resumes major combat operations."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Iran claims a drone attack on a Kuwaiti air base used by the US military",
+     "url": "https://apnews.com/article/mideast-wars-kuwait-iran-houthis-503f63be3b61d5ce0845a099ab278d81",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Bloomberg",
+     "headline": "Iran Targets US Center at Kuwait Base for Aiding ‘Oil Smuggling’",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/iran-targets-us-center-at-kuwait-base-for-aiding-oil-smuggling",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+     "url": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+     "lean": "Right"
+    },
+    {
+     "outlet": "Axios",
+     "headline": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+     "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+     "lean": "Lean Left"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "AP and Bloomberg lead with Iran's claim and quote the IRGC's \"oil smuggling\" phrase, while the Fox and Axios headlines put Trump's diplomacy first and do not name the Kuwait attack.",
+   "market": {
+    "text": "[US x Iran effective ceasefire continues through December 15, 2026?](https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-15-20261130) on Polymarket: 72.5% (-14.5 points in 24 h, +13.5 in 7 d).",
+    "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-15-20261130",
+    "venue": "Polymarket",
+    "percent": 72.5,
+    "change": "-14.5 points in 24 h, +13.5 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "AP describes a war with no progress toward a deal, while a market on an \"effective ceasefire\" still sits at 72.5%. The market's word follows its own resolution rules, which this briefing did not read, so the figure is not a plain estimate that fighting has stopped."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/mideast-wars-kuwait-iran-houthis-503f63be3b61d5ce0845a099ab278d81"
+    ],
+    [
+     "Bloomberg",
+     "https://www.bloomberg.com/news/articles/2026-12-14/iran-targets-us-center-at-kuwait-base-for-aiding-oil-smuggling"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The G20 opens at Trump's Doral resort",
+   "text": [
+    "World leaders gather Monday at Trump's Miami-area golf club for two days of talks expected to touch on governance of artificial intelligence, trade and the war in Ukraine, AP reports. The leaders are scheduled to drive north to Mar-a-Lago in Palm Beach for dinner, and local authorities will close a 70-mile stretch of highway for the motorcades. Trump barred South African President Cyril Ramaphosa from the summit. A second AP report says Trump and Xi have an intimate dinner on Tuesday, their fourth face-to-face meeting in less than seven months, and that the White House expects no major announcements from Tuesday's talks. The same report says the trade truce is set to expire Jan. 10."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+     "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Bloomberg",
+     "headline": "Trump Plays Host-in-Chief With Florida G20 Summit",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/trump-plays-host-in-chief-with-florida-g20-summit",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "Trump hosting G20 dinner party at Mar-a-Lago with some world leaders missing",
+     "url": "https://www.washingtontimes.com/news/2026/dec/14/g20-summit-includes-dinner-party-trumps-mar-lago-leaders-missing/",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "DW",
+     "headline": "G20: World leaders double down on diplomacy before summit begins",
+     "url": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236",
+     "lean": "Center"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "The Washington Times runs the AP text nearly word for word, including AP's phrase \"baseless claim\" about the reason for the Ramaphosa ban, so the right-leaning coverage here is wire copy.",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Israel's new government orders a state inquiry into 7 October",
+   "text": [
+    "Israel's new cabinet unanimously approved the highest level of inquiry into the 7 October attack, BBC reports. NPR says the mandate covers diplomatic, military and intelligence decisions back to 2014, a period that includes Eisenkot's own time as chief of staff, and that an interim report is due within a year. The Supreme Court president appoints the members. The New York Post reports that Likud called the panel \"political\" and \"biased.\""
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+     "lean": "Center"
+    },
+    {
+     "outlet": "NPR",
+     "headline": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "New York Post",
+     "headline": "Israel’s new government approves Oct. 7 state inquiry; Likud blasts plan",
+     "url": "https://nypost.com/2026/12/14/world-news/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/",
+     "lean": "Right"
+    },
+    {
+     "outlet": "The New York Times",
+     "headline": "Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks",
+     "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+     "lean": "Lean Left"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "NPR frames the vote as a break with Netanyahu, the New York Post leads with the Likud attack on the panel, and BBC adds polls that put public support as high as 70%.",
+   "market": {
+    "text": "[Gadi Eisenkot announced resignation or removal by March 31, 2027?](https://polymarket.com/event/gadi-eisenkot-announced-resignation-or-removal-as-prime-minister-of-israel-by/gadi-eisenkot-announced-resignation-or-removal-by-march-31-2027) on Polymarket: 8.5% (a new market: no change data yet).",
+    "question": "Gadi Eisenkot announced resignation or removal by March 31, 2027?",
+    "url": "https://polymarket.com/event/gadi-eisenkot-announced-resignation-or-removal-as-prime-minister-of-israel-by/gadi-eisenkot-announced-resignation-or-removal-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 8.5,
+    "change": "a new market: no change data yet",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+    ],
+    [
+     "New York Post",
+     "https://nypost.com/2026/12/14/world-news/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "An earthquake in Gansu kills at least 62",
+   "text": [
+    "An earthquake hit Huining County in Gansu at 5:13 a.m. local time at a depth of 10 km, killing at least 62 people, according to AP. Chinese state media gave the magnitude as 5.8 and the USGS as 5.4, and rescuers searched for 41 people believed to be under debris. DW reports more than 6,300 damaged or destroyed houses in Gansu, with snowfall and landslides slowing relief."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Serbia raises security at defense plants after the Baric blasts",
+   "text": [
+    "The blasts at the Prva Iskra explosives factory killed at least 14 people and injured more than 1,770, CBS News reports, and Acting President Aleksandar Cupic said Serbia will increase security at military and defense industry facilities. Authorities did not rule out sabotage. The Washington Times reports that small detonations still block access to the site, and an Interior Ministry official said \"Drones flew over the entire night.\""
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/14/serbia-explosives-factory-blast-site-experiencing-continued-small/"
+    ],
+    [
+     "PBS",
+     "https://www.pbs.org/newshour/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Police chief finalists meet residents tonight.",
+   "text": "The Board of Police Commissioners named Joseph F. McHale and Doug A. Niemeier as finalists to follow Chief Stacey Graves, and both were previously majors at East Patrol. The forum is Monday, December 14, at the Metropolitan Community College Penn Valley Campus Education Center, Room EC019, 3201 Southwest Trafficway. Doors open at 5:15 p.m. and the forum begins at 6:00 p.m., with questions from residents.",
+   "sources": [
+    [
+     "Northeast News",
+     "https://northeastnews.net/pages/public-forum-announced-to-introduce-police-chief-candidates/"
+    ]
+   ]
+  },
+  {
+   "headline": "Missouri's ban on hemp THC drinks is in effect.",
+   "text": "State law deems anything with more than .4mg of THC per container to be marijuana, and a violation can bring a $5,000 fine per transaction and a class D felony charge. The restrictions took effect Dec. 11, and the Attorney General said enforcement will focus on businesses, not consumers. Sen. David Gregory pre-filed a bill to license hemp beverages, with no hearing date given.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/14/missouris-ban-on-hemp-thc-drinks-in-effect-but-a-push-to-bring-them-back-is-underway/"
+    ]
+   ]
+  },
+  {
+   "headline": "Platte County's homestead tax credit and Park Hill schools.",
+   "text": "Park Hill School District says the credit could mean about $800,000 going back to taxpayers, and it wants to know how those numbers were calculated. Tax bills went out without the credit, and a hearing on the county collector's lawsuit to pause it until 2027 is set for March.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri/platte-county/school-district-concerned-about-losing-funds-due-to-platte-county-homestead-tax-credit"
+    ]
+   ]
+  },
+  {
+   "headline": "Kanbe's Markets expands food rescue with a federal grant.",
+   "text": "The expanded partnership with C&C Produce is expected to keep roughly 10 million pounds of food out of landfills every year, backed by a $5 million EPA SWIFR grant administered through the City of Kansas City, Missouri. Kanbe's works with more than 130 corner stores.",
+   "sources": [
+    [
+     "Startland News",
+     "https://startlandnews.com/2026/12/kanbes-markets-cc-produce/"
+    ]
+   ]
+  },
+  {
+   "headline": "Filing is open for the 2027 mayor and council races.",
+   "text": "Candidate filing opened last week for the 2027 municipal elections, KCUR reports.",
+   "sources": [
+    [
+     "KCUR",
+     "https://www.kcur.org/podcast/kansas-city-today/2026-12-14/a-super-early-look-at-kansas-citys-mayor-and-city-council-races"
+    ]
+   ]
+  }
+ ]
+}
