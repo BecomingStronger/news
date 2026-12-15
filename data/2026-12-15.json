@@ -1,0 +1,328 @@
+{
+ "schema": 1,
+ "day": "2026-12-15",
+ "verified": "2026-12-15 10:32 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "10:32",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Supreme Court leaves Ten Commandments classroom laws in place in Texas and Louisiana",
+   "text": [
+    "The Supreme Court on Monday left in place state laws that require public schools in Texas and Louisiana to display the Ten Commandments, with no noted dissents or written explanation, AP reports. The Daily Wire says the court declined to hear three cases. AP says the decision does not set a new nationwide precedent: the Court struck down a Kentucky law in 1980, and the 5th Circuit found that precedent undermined by a 2022 decision. AP also reports that Nathan Johnson, the Democrat who takes the Texas attorney general post in January, has declined to defend that state's measure."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+     "url": "https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Washington Post",
+     "headline": "Supreme Court lets stand Texas, Louisiana laws on Ten Commandments in public schools",
+     "url": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Daily Wire",
+     "headline": "SCOTUS Hands States Major Win On Ten Commandments In Schools",
+     "url": "https://www.dailywire.com/news/scotus-hands-states-major-win-on-ten-commandments-in-schools",
+     "lean": "Right"
+    },
+    {
+     "outlet": "The Federalist",
+     "headline": "SCOTUS Rejects Challenge To Texas Law Requiring Ten Commandments In Classrooms",
+     "url": "https://thefederalist.com/2026/12/14/scotus-rejects-challenge-to-texas-law-requiring-ten-commandments-in-classrooms/",
+     "lean": "Right"
+    },
+    {
+     "outlet": "SCOTUSblog",
+     "headline": "Court declines to hear cases on Ten Commandments in public schools",
+     "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+     "lean": "Center"
+    }
+   ],
+   "divergence": "High",
+   "divergence_text": "AP stresses the narrow effect of a refusal to hear the cases, while The Daily Wire calls it a \"Major Win\" for the states and the Washington Post page calls it a major legal shift.",
+   "market": null,
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "A refusal to hear a case is not a ruling on the merits. The laws stand in the 5th Circuit, but other courts are not bound by the order."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c"
+    ],
+    [
+     "The Daily Wire",
+     "https://www.dailywire.com/news/scotus-hands-states-major-win-on-ten-commandments-in-schools"
+    ],
+    [
+     "SCOTUSblog",
+     "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Judge dismisses the classified-leak case against James Comey as too late",
+   "text": [
+    "Judge Trevor McFadden dismissed the Justice Department's case against James Comey for allegedly leaking classified information to the New York Times, Reason reports. The charging document was an information, not a grand jury indictment, and the judge called it \"a legal nullity.\" The ruling does not bar a grand jury from investigating Comey or a timely indictment. Fox News calls the case the Justice Department's third bid to prosecute Comey in 18 months, and reports that Trump called the ruling \"very unfair.\""
+   ],
+   "frames": [
+    {
+     "outlet": "Reason",
+     "headline": "Court Dismisses Classified Document Case Against James Comey",
+     "url": "https://reason.com/volokh/2026/12/14/court-dismisses-classified-document-case-against-james-comey/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Axios",
+     "headline": "Judge tosses charges against James Comey",
+     "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "Judge tosses another Trump administration effort to charge James Comey",
+     "url": "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
+     "url": "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "NBC and Fox both stress that the effort repeats, and Fox puts the judge's nominator in its headline. Reason and Axios state the dismissal only.",
+   "market": {
+    "text": "[James Comey charges dropped by December 31?](https://polymarket.com/event/james-comey-charges-dropped-by-december-31-20260729183700711) on Polymarket: 8.5% (+0.5 points in 24 h, -3 in 7 d).",
+    "question": "James Comey charges dropped by December 31?",
+    "url": "https://polymarket.com/event/james-comey-charges-dropped-by-december-31-20260729183700711",
+    "venue": "Polymarket",
+    "percent": 8.5,
+    "change": "+0.5 points in 24 h, -3 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The market asks whether charges are \"dropped.\" This briefing did not read its rules, so it does not know whether a court dismissal counts, or which of the cases the market covers."
+    }
+   ],
+   "sources": [
+    [
+     "Reason",
+     "https://reason.com/volokh/2026/12/14/court-dismisses-classified-document-case-against-james-comey/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Russia and Ukraine begin their largest prisoner exchange of the war",
+   "text": [
+    "Five hundred people on each side were exchanged on the first day of the swap, with hundreds more due on the second day, the BBC reports, for a total of 3,000. The Guardian puts the exchange at more than 3,400 prisoners, with 1,702 released by each side at the Novaya Guta checkpoint on the border of Belarus. The BBC says the two sides agreed to the swap at the last trilateral talks in Abu Dhabi last month, and the Guardian calls it the only concrete outcome of those talks."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Bloomberg",
+     "headline": "Zelenskyy Says 500 POWs Return as Record Swap With Russia Starts",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/ukraine-and-russia-to-begin-biggest-pow-swap-since-2022-invasion",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Russia and Ukraine to exchange more than 3,400 prisoners over two days",
+     "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
+     "lean": "Left"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Russia, Ukraine Set for Largest Prisoner Swap",
+     "url": "https://www.newsmax.com/newsfront/russia-ukraine-prisoners/2026/12/15/id/1279573",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "The headlines agree. The Guardian adds the context that little points to a halt in the fighting beyond the announced dates.",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by December 31, 2026?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-december-31-2026) on Polymarket: 2.1% (-1.6 points in 24 h, -0.5 in 7 d).",
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-december-31-2026",
+    "venue": "Polymarket",
+    "percent": 2.1,
+    "change": "-1.6 points in 24 h, -0.5 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange"
+    ],
+    [
+     "Bloomberg",
+     "https://www.bloomberg.com/news/articles/2026-12-15/ukraine-and-russia-to-begin-biggest-pow-swap-since-2022-invasion"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "At the G20, Putin defends the war and European leaders push back",
+   "text": [
+    "Putin told the G20 that the war is not \"an invasion of Ukraine by Russian forces,\" AP reports, and German Chancellor Merz answered, \"You have not won 1 square meter of territory this year.\" Trump said \"it takes two to tango\" and that \"You have to get President Zelensky also,\" the BBC reports, and Zelensky was not invited. Breitbart's account of the summit does not mention the exchange."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by March 31, 2027?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027) on Polymarket: 12.5% (+1.5 points in 7 d).",
+    "question": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 12.5,
+    "change": "+1.5 points in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/14/world-leaders-gather-miami-g20-summit/"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "OpenAI proposes a new federal AI agency",
+   "text": [
+    "Altman and Brockman are in Washington on Tuesday to pitch a new U.S. government agency to help regulate artificial intelligence, AP reports, crediting Axios. Axios, citing OpenAI's Lehane, says the agency would set \"clear limits on the capabilities of the most powerful AI systems, with safety checkpoints,\" could inspect AI development directly or through independent experts, and would make companies that cannot meet its standards address the risks before they continue. Axios also reports that OpenAI will not wait for federal action and will work with California and other states."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[U.S. enacts AI safety bill before 2027?](https://polymarket.com/event/us-enacts-ai-safety-bill-before-2027) on Polymarket: 2.6% (+1.1 points in 24 h, -0.7 in 7 d).",
+    "question": "U.S. enacts AI safety bill before 2027?",
+    "url": "https://polymarket.com/event/us-enacts-ai-safety-bill-before-2027",
+    "venue": "Polymarket",
+    "percent": 2.6,
+    "change": "+1.1 points in 24 h, -0.7 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Police chief finalists meet residents.",
+   "text": "Residents met the two finalists for police chief on Monday and said they want change and stronger ties between police and the community. The Board of Police Commissioners interviews each finalist on Tuesday.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri/clay-county/kansas-city-residents-meet-two-finalists-for-next-kcpd-police-chief"
+    ]
+   ]
+  },
+  {
+   "headline": "911 wait times improve but miss the national standard.",
+   "text": "The average emergency call wait for KCPD dropped from 39 seconds to 35 seconds between 2023 and 2025, according to MARC. In November the city answered roughly 69.32% of calls within 15 seconds, against a NENA recommendation of 90%.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/douglas-county/kcpd-911-wait-times-improve-but-kansas-city-still-falls-short-of-national-answer-time-standard"
+    ]
+   ]
+  },
+  {
+   "headline": "Power & Light bonds still cost the city.",
+   "text": "Kansas City has covered at least $210 million in bond shortfalls for the district, and payments could spike as larger principal amounts come due. The council still debates incentives for more downtown projects.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/15/20-years-later-and-still-buried-in-debt-what-lessons-does-power-light-district-hold-for-kc/"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas unemployment site still offline.",
+   "text": "The Kansas Department of Labor said on Dec. 12, \"We currently do not know when the UI system will be back online.\" A cybersecurity analyst said recovery could take weeks to months.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/johnson-county/been-scrambling-ever-since-kansas-unemployment-website-still-offline-a-week-after-cyberattack"
+    ]
+   ]
+  },
+  {
+   "headline": "Lawsuit over a withheld school funding report.",
+   "text": "A suit alleges that Gov. Mike Kehoe's office conspired with state education officials to withhold a report on how Missouri funds public schools. The task force was due to report by Dec. 1, but the report is now postponed until the end of July, after lawmakers approve the next budget.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/15/missouri-governors-office-sued-over-refusal-to-release-school-funding-report/"
+    ]
+   ]
+  },
+  {
+   "headline": "Oak Park Mall rezoning advances.",
+   "text": "Overland Park planners approved zoning changes for a 120-room hotel and 260 units of housing at the mall. The plan still needs full City Council approval on January 11th.",
+   "sources": [
+    [
+     "FOX4 KC",
+     "https://fox4kc.com/news/zoning-change-paves-way-for-apartments-hotel-and-theater-at-oak-park-mall/"
+    ]
+   ]
+  }
+ ]
+}
