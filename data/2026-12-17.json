@@ -1,0 +1,324 @@
+{
+ "schema": 1,
+ "day": "2026-12-17",
+ "verified": "2026-12-17 09:27 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "09:27",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Trump vetoes the second Epstein files bill, and the House votes on an override",
+   "text": [
+    "Trump vetoed a bill that sought to compel his administration to release more Epstein records, and the House scheduled an override vote for Thursday morning. If it succeeds, it will be the first override of a Trump veto in his second term. The bill passed the House 419-4 and the Senate by unanimous consent. It lets state attorneys general and victims sue the Justice Department in federal court to compel release, but it sets no release date."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+     "url": "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+     "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
+     "lean": "Right"
+    },
+    {
+     "outlet": "ABC News",
+     "headline": "House to vote on overriding Trump veto on 2nd Epstein Files Transparency Act",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Republicans knock ‘terrible’ Trump Epstein bill veto",
+     "url": "https://thehill.com/homenews/house/6287070-republican-criticism-donald-trump-veto-epstein-files-bill/",
+     "lean": "Center"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "Fox leads with the President's word \"unconstitutional\", AP leads with \"rejecting calls for transparency\", and The Hill leads with criticism from inside his own party.",
+   "market": {
+    "text": "[Senate Votes to Override Trump's Veto of Epstein Files Transparency Act II?](https://polymarket.com/event/senate-votes-to-override-trumps-veto-of-epstein-files-transparency-act-ii) on Polymarket: 93.5% (a new market: no change data yet).",
+    "question": "Senate Votes to Override Trump's Veto of Epstein Files Transparency Act II?",
+    "url": "https://polymarket.com/event/senate-votes-to-override-trumps-veto-of-epstein-files-transparency-act-ii",
+    "venue": "Polymarket",
+    "percent": 93.5,
+    "change": "a new market: no change data yet",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The bill does not release any file by itself. It creates a right to sue, so an override starts litigation, not a disclosure."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6287070-republican-criticism-donald-trump-veto-epstein-files-bill/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Lutnick says the businesswoman in the Nvidia chip case will be indicted \"very soon\"",
+   "text": [
+    "Commerce Secretary Howard Lutnick told the Senate Banking Committee that he expects Alice Huang and her associate Kang Wei to be indicted very soon. TechCrunch notes that Commerce has no oversight over Justice Department prosecutorial decisions. Lutnick said BIS opened its Megaspeed investigation in late 2024 and that Nvidia cut off Megaspeed's chip supply in June 2025. Senators of both parties were hostile: Sen. Kennedy said \"our export controls are leaking like the Titanic.\""
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+     "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "TechCrunch",
+     "headline": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "New York Post",
+     "headline": "Jensen Huang’s Chinese mistress, reported spy, to be indicted ‘very soon,’ Lutnick claims during House grilling",
+     "url": "https://nypost.com/2026/12/17/us-news/jensen-huangs-chinese-mistress-reported-spy-to-be-indicted-very-soon-lutnick-claims-during-house-grilling/",
+     "lean": "Right"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "WATCH: Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
+     "url": "https://www.washingtontimes.com/news/2026/dec/17/watch-commerce-sec-howard-lutnick-testifying-hostile-senate-seeking/",
+     "lean": "Lean Right"
+    }
+   ],
+   "divergence": "High",
+   "divergence_text": "The New York Post frames a personal scandal and puts the hearing in the House. AP, TechCrunch and The Washington Times frame an export-control failure in a Senate committee.",
+   "market": {
+    "text": "[Jensen Huang announced resignation or removal again by December 31, 2026?](https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026) on Polymarket: 4.7% (-0.1 points in 24 h, -1.4 in 7 d).",
+    "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+    "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+    "venue": "Polymarket",
+    "percent": 4.7,
+    "change": "-0.1 points in 24 h, -1.4 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "A cabinet secretary's forecast of an indictment is not an indictment. The Justice Department, not Commerce, makes that decision."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+    ],
+    [
+     "New York Post",
+     "https://nypost.com/2026/12/17/us-news/jensen-huangs-chinese-mistress-reported-spy-to-be-indicted-very-soon-lutnick-claims-during-house-grilling/"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/17/watch-commerce-sec-howard-lutnick-testifying-hostile-senate-seeking/"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The EU fines TikTok €1.91bn over addictive design",
+   "text": [
+    "The European Commission fined TikTok €1.91bn (£1.6bn), the largest fine so far under the Digital Services Act, and told it to remove addictive features such as infinite scroll. Commissioner Virkkunen said the app \"functions like a slot machine, that even minors can access 24/7.\" TikTok has until May 2027 to submit an action plan. TikTok said it strongly disagreed and will appeal."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+     "lean": "Center"
+    },
+    {
+     "outlet": "DW",
+     "headline": "EU hits TikTok with record fine over addictive design",
+     "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "EU Fines TikTok $2 Billion Over Addictive Design",
+     "url": "https://www.newsmax.com/newsfront/tiktok-fine-eu/2026/12/17/id/1279857",
+     "lean": "Right"
+    },
+    {
+     "outlet": "France 24",
+     "headline": "EU fines TikTok record €1.9 billion over 'harmful' addictive design",
+     "url": "https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design",
+     "lean": "Not rated"
+    },
+    {
+     "outlet": "The New York Times",
+     "headline": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+     "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+     "lean": "Lean Left"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "All outlets frame a record fine over design. The only difference is the currency in the headline.",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Philippine Senate removes Vice President Sara Duterte",
+   "text": [
+    "The Senate found Duterte guilty of amassing unexplained wealth, removed her and banned her from public office. The BBC reports a vote of 15 guilty and 4 not guilty, with no appeal process. The Washington Times calls the result a victory for President Marcos that will likely suit US interests, a judgment that the BBC and AP do not make."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/17/philippine-vice-president-sara-duterte-removed-office-unexplained/"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "UK Prime Minister Burnham plans to replace the House of Lords with an elected Senate",
+   "text": [
+    "Burnham said he will bring forward legislation to replace the House of Lords with a \"Senate of the Nations and Regions,\" elected from votes cast at the next general election. The plan is part of a 10-year \"Hope for Britain\" program. Opposition Leader Badenoch called it \"constitutional tinkering\" that \"is not serious.\""
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "DW",
+     "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/world/4837473/burnham-reveal-plan-abolish-house-of-lords/"
+    ],
+    [
+     "Just the News",
+     "https://justthenews.com/world/europe/uk-prime-minister-burnham-plans-abolish-house-lords"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Board selects Doug A. Niemeier as the 49th KCPD chief.",
+   "text": "The Board of Police Commissioners announced the choice on December 15 after five listening sessions in October and November. Chief Stacey Graves retires on Friday, December 18, and the swearing-in is Monday, December 21.",
+   "sources": [
+    [
+     "Northeast News",
+     "https://northeastnews.net/pages/new-chief-of-police-niemeyer-selected-following-public-input/"
+    ]
+   ]
+  },
+  {
+   "headline": "Missouri schools get A-F grades today.",
+   "text": "Results post at noon on the DESE website. The Missouri State Teachers Association warns that D or F labels will make it harder to retain or recruit teachers.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri-to-release-a-f-report-card-grades-for-schools-and-districts"
+    ]
+   ]
+  },
+  {
+   "headline": "Kehoe declares a cyber state of emergency.",
+   "text": "The order lets the state bypass normal procurement to hire staff and buy software and support, and it remains in effect through March 31.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/16/missouri-governor-declares-state-of-emergency-over-escalating-cyber-threats/"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas unemployment website still down.",
+   "text": "The outage affects more than 7,000 Kansans with claims, and the Kansas Department of Labor hopes to process claims by phone starting next week. Area nonprofits report more need.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/johnson-county/times-are-tough-kc-non-profits-see-uptick-in-need-amidst-kansas-unemployment-website-outage"
+    ]
+   ]
+  },
+  {
+   "headline": "Osawatomie advances a data center.",
+   "text": "The city council approved the rezoning of the project land, but the community benefits agreement has yet to be revealed.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/miami-county/osawatomie-farmer-shares-concerns-about-data-center-impact-on-property"
+    ]
+   ]
+  },
+  {
+   "headline": "Leawood e-bike rules take effect.",
+   "text": "Officers will issue warnings through June 30, 2027, and riders under 18 must wear helmets.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/15/what-riders-parents-need-know-about-leawoods-new-e-bike-rules/"
+    ]
+   ]
+  }
+ ]
+}
