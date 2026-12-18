@@ -1,0 +1,328 @@
+{
+ "schema": 1,
+ "day": "2026-12-18",
+ "verified": "2026-12-18 07:37 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:37",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Congress overrides the veto of the second Epstein files bill",
+   "text": [
+    "The Senate voted 98-1 and the House 415-5 to override the veto, which AP calls the first override of Trump's second term. The law lets victims, members of Congress and states sue the Justice Department over Epstein records that they think were unlawfully withheld or redacted. Trump said he has \"nothing to hide\" and called the bill \"patently UNCONSTITUTIONAL\", and the BBC reports that Attorney General Todd Blanche signalled that legal challenges could be mounted. Survivors filed two lawsuits within hours."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+     "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "BBC",
+     "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Daily Caller",
+     "headline": "Both Chambers Quickly Override Trump’s Veto Of Epstein Bill",
+     "url": "https://dailycaller.com/2026/12/17/senate-overrides-trump-veto-epstein-files-transparency-act",
+     "lean": "Lean Right"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "All three report the override as a rebuke, but AP leads with a \"united Congress\" and a Republican member who says Trump is \"going to pay a price for it\", while The Daily Caller quotes Trump's \"I will VETO again\" post and a Rapid Response post that says \"EFTA 2.0, however, is unconstitutional\".",
+   "market": null,
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The Daily Caller says the bill earlier passed both chambers \"unanimously\", but its own text gives a House vote of 419-4."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+    ],
+    [
+     "The Daily Caller",
+     "https://dailycaller.com/2026/12/17/senate-overrides-trump-veto-epstein-files-transparency-act"
+    ],
+    [
+     "Senate roll call",
+     "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Lutnick shifts blame at the Senate hearing on Nvidia chip sales",
+   "text": [
+    "Commerce Secretary Howard Lutnick told the Senate Banking Committee that the \"trade team\" ran the China relationship, and he said that the Treasury Secretary \"was wrong\" that Commerce \"has the pen\". He told senators \"It's not the secretary of Commerce's job\" to block Megaspeed's chip purchases, and he said of the H200 licence for China that \"the president approved it\". He also said that a rule coming \"over the next month\" will make chip makers add software so that a chip that reaches China \"bricks and shuts down\"."
+   ],
+   "frames": [
+    {
+     "outlet": "The Hill",
+     "headline": "Lutnick tussles with senators in fiery hearing: 5 takeaways",
+     "url": "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+     "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "ABC News",
+     "headline": "'We didn't really get to the truth': Senators frustrated over Lutnick’s blame game",
+     "url": "https://abcnews.com/Politics/truth-senators-frustrated-lutnicks-blame-game/story?id=139018696",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Daily Wire",
+     "headline": "Lutnick Feuds With Senators In Fiery Nvidia Hearing",
+     "url": "https://www.dailywire.com/news/watch-live-lutnick-in-the-hot-seat-over-a-key-call-in-the-nvidia-scandal",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "AP and ABC use \"shifts blame\" and \"blame game\" and quote Republican chair Tim Scott: \"we didn't really get to the truth\". The Daily Wire opens with Scott's point that the controversy \"predates\" Lutnick.",
+   "market": {
+    "text": "[Howard Lutnick out as Secretary of Commerce by January 31, 2027?](https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31/howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027) on Polymarket: 22.5% (-16 points in 24 h).",
+    "question": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?",
+    "url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31/howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027",
+    "venue": "Polymarket",
+    "percent": 22.5,
+    "change": "-16 points in 24 h",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "TechCrunch notes that false positives in a chip that shuts itself off would be costly. Lutnick called it \"a rule we're working on\"."
+    }
+   ],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/truth-senators-frustrated-lutnicks-blame-game/story?id=139018696"
+    ],
+    [
+     "The Daily Wire",
+     "https://www.dailywire.com/news/watch-live-lutnick-in-the-hot-seat-over-a-key-call-in-the-nvidia-scandal"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Luigi Mangione's federal sentencing is today",
+   "text": [
+    "Prosecutors seek life in prison, the defense asks for 25 years, and the probation office recommended 24 to 30 years. Mangione pleaded guilty in August to stalking and cyberstalking charges, and Judge Margaret Garnett presides. A New York judge rejected his double-jeopardy bid, and AP reports that the state trial is scheduled to begin Feb. 9."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Luigi Mangione faces up to life in prison at Friday sentencing",
+     "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+     "url": "https://apnews.com/article/mangione-thompson-unitedhealthcare-ceo-killing-ee1e853f43af4cd3f3f21c3b84447299",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "MICHAEL RUIZ: Luigi Mangione's bid for mercy invites scrutiny over his life before killing",
+     "url": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-bid-mercy-invites-scrutiny-life-before-killing",
+     "lean": "Right"
+    },
+    {
+     "outlet": "New York Post",
+     "headline": "Mom of Luigi Mangione victim Brian Thompson speaks out ahead sentencing, reveals her heartbreaking last text to son",
+     "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-speaks-out-ahead-of-luigi-mangione-sentencing-reveals-sons-heartbreaking-last-text/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "High",
+   "divergence_text": "The BBC and AP lead with the sentencing memos and public anger at health insurers. The New York Post leads with the victim's mother and calls Mangione a \"deranged Ivy Leaguer\".",
+   "market": {
+    "text": "[Will Luigi Mangione be sentenced to between 25 and 40 years in federal prison?](https://polymarket.com/event/luigi-mangione-federal-prison-sentence/will-luigi-mangione-be-sentenced-to-between-25-and-40-years-in-federal-prison) on Polymarket: 57.5% (-2.5 points in 24 h).",
+    "question": "Will Luigi Mangione be sentenced to between 25 and 40 years in federal prison?",
+    "url": "https://polymarket.com/event/luigi-mangione-federal-prison-sentence/will-luigi-mangione-be-sentenced-to-between-25-and-40-years-in-federal-prison",
+    "venue": "Polymarket",
+    "percent": 57.5,
+    "change": "-2.5 points in 24 h",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/mangione-thompson-unitedhealthcare-ceo-killing-ee1e853f43af4cd3f3f21c3b84447299"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-bid-mercy-invites-scrutiny-life-before-killing"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Ukraine attacks the Kerch Bridge again",
+   "text": [
+    "Crimea's Russian-installed head, Sergei Aksyonov, said Ukraine attacked the bridge overnight, and rail traffic was suspended and then resumed. He gave no damage details, and Ukraine had not commented when the reports were written. Al Jazeera reports that three 48-hour holiday ceasefires are due between December 24 and January 8."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by December 31, 2026?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-december-31-2026) on Polymarket: 3.1% (-0.2 points in 24 h, +1.9 in 7 d).",
+    "question": "Russia x Ukraine ceasefire by December 31, 2026?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-december-31-2026",
+    "venue": "Polymarket",
+    "percent": 3.1,
+    "change": "-0.2 points in 24 h, +1.9 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-crimea-kerch-bridge-67b475736dba82ecbfade32f78d77e52"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Burnham's plan to replace the House of Lords draws a reply from the Palace",
+   "text": [
+    "UK Prime Minister Andy Burnham's 10-year plan would replace the Lords with a senate of \"nations and regions\" that is \"half the size\". Buckingham Palace said it is discussing how \"the existing strengths of the upper chamber\" will be safeguarded, and Burnham said Britain \"can't be a museum state\". Breitbart calls the plan a \"wrecking ball\" and says Burnham has \"no mandate\"."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[UK replaces House of Lords with Senate by December 31, 2027?](https://polymarket.com/event/uk-replaces-house-of-lords-with-senate-by/uk-replaces-house-of-lords-with-senate-by-december-31-2027) on Polymarket: 5.5% (a new market: no change data yet).",
+    "question": "UK replaces House of Lords with Senate by December 31, 2027?",
+    "url": "https://polymarket.com/event/uk-replaces-house-of-lords-with-senate-by/uk-replaces-house-of-lords-with-senate-by-december-31-2027",
+    "venue": "Polymarket",
+    "percent": 5.5,
+    "change": "a new market: no change data yet",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/europe/2026/12/17/no-mandate-isnt-stopping-burnham-from-abolishing-half-of-parliament/"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Council holds the MODESA incentive zones.",
+   "text": "Last week the City Manager's Office filed a trio of MODESA ordinances. After public pressure from KC Tenants and Parents for KC Kids, officials voted on Thursday to hold the stadium zone. MODESA redirects portions of new local and state sales taxes for up to 30 years, and the council will not vote on the Downtown East zone, about 1,471 acres, until at least January.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/18/kc-council-holds-off-on-modesa-incentive-zones-after-critics-flag-too-many-unknowns/"
+    ]
+   ]
+  },
+  {
+   "headline": "Mayor Lucas proposes to sell surplus city property.",
+   "text": "Lucas estimates savings of about $10 million a year, but the list includes the American Jazz Museum and public parks. The ordinance was held at Thursday's meeting and is expected to come back next year.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/johnson-county/kc-proposes-sale-of-surplus-property-mayor-addresses-why-museums-and-parks-are-on-the-list"
+    ]
+   ]
+  },
+  {
+   "headline": "Jackson County budget waits for the new Legislature.",
+   "text": "The Legislature held its last meeting of the year without acting on outgoing County Executive Phil LeVota's proposed budget, and seven of the nine legislators are replaced on Jan. 1. The charter gives lawmakers until Jan. 31 to pass a budget, and the next meeting is Monday, Jan. 11.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/18/jackson-county-budget-likely-wait-new-legislature/"
+    ]
+   ]
+  },
+  {
+   "headline": "KCPD gets a new chief.",
+   "text": "The Board of Police Commissioners hired Doug Niemeier, a deputy chief and 31-year veteran of the department. The report gives no start date.",
+   "sources": [
+    [
+     "KCUR",
+     "https://www.kcur.org/podcast/kansas-city-today/2026-12-18/what-we-know-about-kansas-citys-new-police-chief"
+    ]
+   ]
+  },
+  {
+   "headline": "Missouri schools get their first A-F grades.",
+   "text": "The average score was 79.3, and the State Board of Education is expected to use the system to lower district accreditation for the first time in January.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/18/missouri-schools-get-first-a-f-grades-alongside-annual-state-report/"
+    ]
+   ]
+  },
+  {
+   "headline": "Mission approves a developer for Mission Gateway.",
+   "text": "The city approved a funding agreement with the R.H. Johnson Company, which puts $50,000 into a fund for the city to review incentives. A community meeting is at 7 p.m. on January 14 at the Powell Community Center.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/johnson-county/mission-approves-funding-agreement-with-new-developer-to-explore-long-awaited-mission-gateway-redevelopment"
+    ]
+   ]
+  }
+ ]
+}
