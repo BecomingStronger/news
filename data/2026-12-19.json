@@ -1,0 +1,318 @@
+{
+ "schema": 1,
+ "day": "2026-12-19",
+ "verified": "2026-12-19 10:51 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "10:51",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Trump plans a Kim meeting and threatens to pull troops from South Korea",
+   "text": [
+    "President Trump said he plans to meet North Korean leader Kim Jong Un next year. He also warned that he could pull U.S. troops from South Korea unless Seoul reaches a deal on trade and military costs: \"Hopefully we can work something out. And if we can't, we'll have to leave.\" AP cites a U.S. goods trade deficit with South Korea of $81 billion through October, against $56 billion in 2025. The troop count differs by source: AP says about 28,500, and The Washington Times quotes Trump saying 45,000 and cites about 23,500 from the Defense Manpower Data Center."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+     "url": "https://apnews.com/article/trump-north-korea-kim-jong-un-55b3f6798eb92913e829684806f891f6",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Bloomberg",
+     "headline": "Trump Floats Potential Meeting With North Korea’s Kim Next Year",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-floats-potential-meeting-with-north-korea-s-kim-next-year",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "Trump plans to meet with North Korea's Kim Jong-un in coming year",
+     "url": "https://www.washingtontimes.com/news/2026/dec/18/trump-plans-meet-north-koreas-kim-jong-un-coming-year/",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Trump threatens to pull US troops from South Korea over trade deficit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+     "lean": "Lean Left"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The Washington Times and Bloomberg head the story with the Kim meeting, and AP and Al Jazeera put the troop threat in the headline.",
+   "market": {
+    "text": "[Trump meets with Kim Jong Un by June 30, 2027?](https://polymarket.com/event/trump-meets-with-kim-jong-un-by/trump-meets-with-kim-jong-un-by-june-30-2027) on Polymarket: 25.5% (-10.5 points in 24 h, +3 in 7 d).",
+    "question": "Trump meets with Kim Jong Un by June 30, 2027?",
+    "url": "https://polymarket.com/event/trump-meets-with-kim-jong-un-by/trump-meets-with-kim-jong-un-by-june-30-2027",
+    "venue": "Polymarket",
+    "percent": 25.5,
+    "change": "-10.5 points in 24 h, +3 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The market fell 11 points on the day Trump announced the plan, on $1K of volume. A thin market moves on a small number of trades, so treat the fall as weak evidence. The troop figures in the coverage span 23,500 to 45,000."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/trump-north-korea-kim-jong-un-55b3f6798eb92913e829684806f891f6"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/18/trump-plans-meet-north-koreas-kim-jong-un-coming-year/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Rubio opens deportation of Somali refugees without green cards",
+   "text": [
+    "Secretary of State Rubio determined that Somali refugees who lack permanent residency \"present serious adverse foreign policy consequences\", which lets DHS begin removals. The BBC, citing the White House, says more than 4,440 people are affected. Al Jazeera says around 4,400. The State Department says Somalia poses a \"persistent terrorist threat\" and that Somali refugees \"disproportionately take federal welfare\". Global Refuge, a resettlement nonprofit, called the move \"cruel\" and said that everyone affected passed security screening."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "US says thousands of Somali refugees could be deported",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
+     "url": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Daily Wire",
+     "headline": "Rubio Triggers Deportation Push Against Thousands Of Somali Refugees",
+     "url": "https://www.dailywire.com/news/rubio-triggers-deportation-push-against-thousands-of-somali-refugees",
+     "lean": "Right"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Somali refugees in the US face deportation under new plans",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans",
+     "lean": "Lean Left"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The Daily Wire carries the State Department's rationale, including that the refugees \"have not assimilated\", and the BBC leads with the nonprofit's response.",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/"
+    ],
+    [
+     "The Daily Wire",
+     "https://www.dailywire.com/news/rubio-triggers-deportation-push-against-thousands-of-somali-refugees"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Lutnick points at Bessent and Greer in the Nvidia chip scandal",
+   "text": [
+    "Commerce Secretary Lutnick told the Senate Banking Committee that Treasury Secretary Bessent and Trade Representative Greer \"run trade policy and export control policy with respect to China\". The Blaze reports that Megaspeed went on the Commerce list in November 2026, \"17 months after\" Nvidia put it on an internal no-sell list. Trump then held a meeting and said: \"They had a meeting. It was a good meeting and what came up? Unity.\" Chairman Tim Scott will seek testimony from Bessent and Greer, per The Washington Times."
+   ],
+   "frames": [
+    {
+     "outlet": "The Hill",
+     "headline": "Trump economic adviser: Lutnick ‘spoke truthfully for himself’",
+     "url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "Trump stresses Cabinet unity after Lutnick points fingers at Bessent, Greer in chip scandal",
+     "url": "https://www.washingtontimes.com/news/2026/dec/18/trump-stresses-cabinet-unity-lutnick-points-fingers-bessent-greer/",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "The Blaze",
+     "headline": "Howard Lutnick grilled in hostile hearing over Nvidia chips allegedly smuggled into China",
+     "url": "https://www.theblaze.com/tech/nvidia-senate-hearing-lutnick",
+     "lean": "Right"
+    },
+    {
+     "outlet": "Bloomberg",
+     "headline": "Trump Brings Bessent, Lutnick in for ‘Unity’ Meeting Amid Feud",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-brings-bessent-lutnick-in-for-unity-meeting-amid-feud",
+     "lean": "Center"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "Right-leaning outlets are the harshest on Lutnick here: The Blaze says he \"mostly dodged responsibility\".",
+   "market": {
+    "text": "[Howard Lutnick out as Secretary of Commerce by January 31, 2027?](https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31/howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027) on Polymarket: 15% (-6.5 points in 24 h, -10.5 in 7 d).",
+    "question": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?",
+    "url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31/howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027",
+    "venue": "Polymarket",
+    "percent": 15.0,
+    "change": "-6.5 points in 24 h, -10.5 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "",
+     "text": "*No left-leaning outlet among the feeds that this briefing reads covered this story.*"
+    },
+    {
+     "label": "Epistemic note",
+     "text": "The note of December 18 printed 22.5% for Lutnick's exit by January 31. The market fell after the unity meeting, which suggests traders read the meeting as protection for him."
+    }
+   ],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/18/trump-stresses-cabinet-unity-lutnick-points-fingers-bessent-greer/"
+    ],
+    [
+     "The Blaze",
+     "https://www.theblaze.com/tech/nvidia-senate-hearing-lutnick"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Soldier convicted of wire fraud over Polymarket bets on the Maduro raid",
+   "text": [
+    "A jury convicted a special forces soldier of wire fraud over bets on the Maduro raid and acquitted him on four other counts. NBC News says that sentencing is set for June 25 and that prosecutors say he made more than $400,000. The Washington Times says the split verdict \"is unlikely to settle\" whether the Commodity Exchange Act applies to prediction markets."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/18/special-forces-soldier-convicted-wire-fraud-betting-maduro-raid/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Mangione sentenced to more than 35 years in federal prison",
+   "text": [
+    "Luigi Mangione received 35 years and five months in federal prison for the killing of UnitedHealthcare executive Brian Thompson, per the BBC. Prosecutors asked for life and the defense asked for 25 years. The judge called the killing an \"assassination\", and the state murder trial is set for February."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/18/luigi-mangione-sentenced-35-years-prison-killing-healthcare-executive/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/us/michael-ruiz-slain-ceos-brother-delivers-rebuke-makes-killer-luigi-mangione-scrap-sentencing-speech"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Council holds off on MODESA incentive zones.",
+   "text": "The City Manager's Office filed three ordinances: one expands the MODESA zone around the Power & Light District, and two create new zones for Current and Royals stadium projects and for East Side neighborhoods around 18th and Vine. MODESA redirects portions of new local and state sales taxes for up to 30 years. The Downtown Sports Districts ordinance is tabled until at least Jan. 28.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/18/kc-council-holds-off-on-modesa-incentive-zones-after-critics-flag-too-many-unknowns/"
+    ]
+   ]
+  },
+  {
+   "headline": "Missouri bill would trade data center tax breaks for an end to the grocery sales tax.",
+   "text": "House Bill 638 would end a sales tax exemption for data center projects and eliminate the state sales tax on groceries starting in 2028. Gov. Mike Kehoe has also made the grocery tax cut a priority for the session.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri-bill-would-end-data-center-tax-breaks-to-fund-elimination-of-grocery-sales-tax"
+    ]
+   ]
+  },
+  {
+   "headline": "Senior apartment building in KCK faces a Jan. 1 move-out.",
+   "text": "An unfit notice went up Dec. 15 at Town House Apartments, 1021 N. 7th St., a building for residents 55 and up. Residents must vacate by Jan. 1 unless the building submits an action plan to the city by Dec. 21.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/wyandotte-county/town-house-apartments-residents-on-edge-after-unfit-notice-threatens-jan-1-eviction"
+    ]
+   ]
+  },
+  {
+   "headline": "New police chief named.",
+   "text": "The Board of Police Commissioners hired Doug Niemeier, a deputy chief and 31-year veteran of the department. KCUR reports that under his leadership the Investigations Bureau recorded its highest homicide clearance rates in department history.",
+   "sources": [
+    [
+     "KCUR",
+     "https://www.kcur.org/podcast/kansas-city-today/2026-12-18/what-we-know-about-kansas-citys-new-police-chief"
+    ]
+   ]
+  },
+  {
+   "headline": "First A-to-F school grades.",
+   "text": "Missouri's new grading system released its first scores Dec. 17. A Beacon analysis of all 20 Kansas City charter schools and about two dozen area districts found that eight received an A, 19 a B, 12 a C and seven a D.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/18/missouri-a-to-f-school-grades-2026/"
+    ]
+   ]
+  },
+  {
+   "headline": "No signal-timing change after the I-670 closure.",
+   "text": "A city spokesman confirms that the city has not changed traffic signal timing in response to the I-670 closure, which began Dec. 2. The city says its Traffic Operations Center is monitoring intersections and coordinating with MoDOT.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/19/city-responds-traffic-signal-timing-following-i-670-closure/"
+    ]
+   ]
+  }
+ ]
+}
