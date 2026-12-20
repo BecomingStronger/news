@@ -1,0 +1,338 @@
+{
+ "schema": 1,
+ "day": "2026-12-20",
+ "verified": "2026-12-20 10:26 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "10:26",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Pro-Netanyahu protests turn violent in Tel Aviv",
+   "text": [
+    "Rallies against the government of Prime Minister Eisenkot turned violent, \"leaving 43 police officers injured and leading to 45 arrests,\" according to DW. Police said hundreds of rioters on the Ayalon Highway threw rocks at officers, fired pyrotechnic devices and set fires, and the highway was closed for several hours. France 24 says Eisenkot ousted Netanyahu a week ago with a broad left-to-right coalition, and DW says the government relies on parliamentary support from parties that represent Israel's Arab minority. Eisenkot said his government \"will not surrender.\""
+   ],
+   "frames": [
+    {
+     "outlet": "DW",
+     "headline": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+     "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265",
+     "lean": "Center"
+    },
+    {
+     "outlet": "France 24",
+     "headline": "Netanyahu supporters riot in Tel Aviv, wounding more than 40 police officers",
+     "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
+     "lean": "Not rated"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Tens of Thousands Flood Tel Aviv in Largest Protest Against Eisenkot Govt. — Netanyahu Vows to Fight ‘Everywhere’",
+     "url": "https://www.breitbart.com/politics/2026/12/19/tens-of-thousands-flood-tel-aviv-in-largest-protest-against-eisenkot-govt-netanyahu-vows-to-fight-everywhere/",
+     "lean": "Right"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Thousands protest in Tel Aviv in largest demonstration since Prime Minister Eisenkot took office",
+     "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9",
+     "lean": "Lean Left"
+    }
+   ],
+   "divergence": "High",
+   "divergence_text": "Breitbart heads the story as the largest protest against the government and quotes Netanyahu's vow to fight in the Knesset and the streets, and the part of its text that this briefing read does not mention the injured police or the arrests. DW and France 24 lead with the riot.",
+   "market": {
+    "text": "[Gadi Eisenkot announced resignation or removal by June 30, 2027?](https://polymarket.com/event/gadi-eisenkot-announced-resignation-or-removal-as-prime-minister-of-israel-by/gadi-eisenkot-announced-resignation-or-removal-by-june-30-2027) on Polymarket: 13.5% (+2 points in 7 d).",
+    "question": "Gadi Eisenkot announced resignation or removal by June 30, 2027?",
+    "url": "https://polymarket.com/event/gadi-eisenkot-announced-resignation-or-removal-as-prime-minister-of-israel-by/gadi-eisenkot-announced-resignation-or-removal-by-june-30-2027",
+    "venue": "Polymarket",
+    "percent": 13.5,
+    "change": "+2 points in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The injury counts differ by source. Police gave 43 officers injured, and France 24 reports that Magen David Adom evacuated 34 injured people, including nine police."
+    }
+   ],
+   "sources": [
+    [
+     "DW",
+     "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/19/tens-of-thousands-flood-tel-aviv-in-largest-protest-against-eisenkot-govt-netanyahu-vows-to-fight-everywhere/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Serbia asks for international help with the factory explosion investigation, and a report points to Russian military intelligence",
+   "text": [
+    "The explosion at a factory near Belgrade killed 16 people and injured more than 1,700 a week ago, and Serbia wants the investigation \"internationalised,\" the BBC reports. The Hill, which cites a New York Times report, says U.S. officials reportedly suspect the GRU. Russia's Foreign Ministry spokeswoman Zakharova called the claim \"entirely groundless speculations.\" Bloomberg reports that the plant was on a Russian intelligence list of potential targets, and its sources cautioned that a place on the list does not by itself mean that Russia was behind the blasts."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+     "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "Serbia to seek international help for probe into blasts at an explosives factory",
+     "url": "https://www.washingtontimes.com/news/2026/dec/19/serbia-seek-international-help-probe-blasts-explosives-factory/",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "France 24",
+     "headline": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+     "lean": "Not rated"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The Hill and France 24 lead with the attribution to Russia. The Washington Times, which carries AP text, leads with the Serbian request for help and says that officials have not ruled out sabotage.",
+   "market": {
+    "text": "[Serbia blames Russia for arms factory explosion by June 30, 2027?](https://polymarket.com/event/serbia-blames-arms-factory-explosion-on-russia-byptptpt) on Polymarket: 32.5% (+12 points in 24 h).",
+    "question": "Serbia blames Russia for arms factory explosion by June 30, 2027?",
+    "url": "https://polymarket.com/event/serbia-blames-arms-factory-explosion-on-russia-byptptpt",
+    "venue": "Polymarket",
+    "percent": 32.5,
+    "change": "+12 points in 24 h",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "",
+     "text": "*No left-leaning outlet among the feeds that this briefing reads covered this story.*"
+    },
+    {
+     "label": "Epistemic note",
+     "text": "The attribution rests on unnamed U.S. and allied officials in one newspaper report. The BBC says that Serbian officials have so far not commented on it."
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/"
+    ],
+    [
+     "Bloomberg",
+     "https://www.bloomberg.com/news/articles/2026-12-20/destroyed-serbian-tnt-maker-was-among-russia-s-potential-targets"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/19/serbia-seek-international-help-probe-blasts-explosives-factory/"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Rubio determines that Somali refugees without permanent residence can be deported",
+   "text": [
+    "Secretary of State Rubio decided on Friday that Somali refugees who have not become lawful permanent residents can face removal proceedings, CBS News reports. The State Department gave \"roughly 4,400\" people in that group, of \"more than 150,000\" admitted since 1991, and cited \"serious adverse foreign policy consequences\" and \"a persistent terrorist threat.\" A White House fact sheet says the step \"sets the stage for DHS to begin the process of removing ALL remaining Somali nationals currently in the United States with refugee status.\""
+   ],
+   "frames": [
+    {
+     "outlet": "CBS News",
+     "headline": "Rubio clears way for DHS to deport Somali refugees who don't have permanent residence",
+     "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "NPR",
+     "headline": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "Trump team pushes to boot Somali refugees, citing security, lack of assimilation",
+     "url": "https://www.washingtontimes.com/news/2026/dec/19/trump-announces-major-move-deport-somali-refugees-cites-security-lack/",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+     "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm",
+     "lean": "Lean Left"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The Washington Times gives the department's reasons as a lack of assimilation and fraud. NPR quotes a refugee aid group that calls it \"a blanket determination,\" and NPR and The Washington Times both report the advocates' view that stalled green card applications caused the gap in status.",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/19/trump-announces-major-move-deport-somali-refugees-cites-security-lack/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Three people survive a U.S. strike on a boat in the eastern Pacific",
+   "text": [
+    "Three people survived Friday's strike on a low-profile boat, were transferred to Coast Guard Cutter Spencer and are being taken to Colombia, The Hill reports, and it calls survivors \"a rare occasion.\" AP gives \"at least 257\" people killed in the campaign after a separate Saturday strike killed four in the Caribbean. AP and The Washington Times say the administration has offered little evidence for its claims, and critics call the strikes extrajudicial killings."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/us/us-kills-four-alleged-narcoterrorists-strike-boat-spotted-caribbean-trafficking-route"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/19/3-people-survive-us-military-strike-accused-drug-smuggling-vessel/"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Vance is heckled at the Turning Point USA event in Phoenix",
+   "text": [
+    "Vice President Vance spoke about the midterms, the next steps for the GOP and the legacy of Charlie Kirk, and he invited hecklers to the stage, The Hill reports. ABC News says some hecklers were removed from the venue. The Washington Times says hecklers chanted \"never Vance\" and \"McEntee,\" and that McEntee told the same event that \"The Iran war was a big, fat mistake.\""
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Will J.D. Vance not announce a run for the Republican nomination before 2028?](https://polymarket.com/event/jd-vance-2028-election-exact-outcome/will-jd-vance-not-run-for-president-by-the-end-of-2027) on Polymarket: 20% (-7 points in 24 h, -3.5 in 7 d).",
+    "question": "Will J.D. Vance not announce a run for the Republican nomination before 2028?",
+    "url": "https://polymarket.com/event/jd-vance-2028-election-exact-outcome/will-jd-vance-not-run-for-president-by-the-end-of-2027",
+    "venue": "Polymarket",
+    "percent": 20.0,
+    "change": "-7 points in 24 h, -3.5 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/19/vance-heckled-turning-point-presenting-vision-bruised-gop/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/19/chaos-in-arizona-at-turning-point-event-as-jd-vance-mixes-it-up-with-heckler-get-your-ass-on-up-here/"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "The Royals stadium gets state tax credits while the state budget shrinks.",
+   "text": "The Missouri Development Finance Board approved $50 million in tax credits for the Royals' planned downtown stadium and $7 million for the Current's stadium, and the Royals must put up $100 million to receive theirs. The Kansas City Council delayed the stadium incentive district until at least Jan. 28.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/20/missouris-budget-is-shrinking-its-stadium-subsidies-are-moving-ahead/"
+    ]
+   ]
+  },
+  {
+   "headline": "A new police chief takes office Monday.",
+   "text": "The Board of Police Commissioners selected Doug Niemeier as the 49th Chief of Police after public listening sessions, and the swearing-in is Monday, Dec. 21.",
+   "sources": [
+    [
+     "Northeast News",
+     "https://northeastnews.net/pages/new-chief-of-police-niemeyer-selected-following-public-input/"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas opens a new path for unemployment certifications after a cyberattack.",
+   "text": "The KDOL unemployment system went down Dec. 8 after an attack on several state unemployment systems. People with existing claims can file weekly certifications through a new path on the KDOL website, and new claims must wait but can be backdated.",
+   "sources": [
+    [
+     "KMBC",
+     "https://www.kmbc.com/article/kdol-launching-new-path-for-unemployment-claims-after-cyberattack/74752265"
+    ]
+   ]
+  },
+  {
+   "headline": "The reStart family shelter grows from 13 families to 45 suites.",
+   "text": "The expansion came after reStart received 718 calls from families who wanted shelter in 2025, and its upStart program commits to 100 housing units over five years for households at or below 30% of Area Median Income.",
+   "sources": [
+    [
+     "The Pitch",
+     "https://www.thepitchkc.com/45-years-of-restart-kc-nonprofits-continued-work-to-address-houselessness/"
+    ]
+   ]
+  },
+  {
+   "headline": "Planned Parenthood Great Plains rebuilds its physician staff.",
+   "text": "The affiliate had two staff physicians when Missouri banned abortion in 2022 and now has five physicians and two licensed fellows, through a fellowship program launched in 2023.",
+   "sources": [
+    [
+     "The Pitch",
+     "https://www.thepitchkc.com/missouri-voters-backed-abortion-rights-twice-finding-and-training-doctors-is-harder/"
+    ]
+   ]
+  },
+  {
+   "headline": "School screen time limits head to statehouses in 2027.",
+   "text": "Kansas and Missouri were among at least eight states where screen time bills fell short in 2026, and advocates hope the Kansas bill returns in 2027.",
+   "sources": [
+    [
+     "Kansas Reflector",
+     "https://kansasreflector.com/2026/12/20/repub/school-screen-time-laws-are-evolving-from-how-much-to-what-kind-of-content/"
+    ]
+   ]
+  }
+ ]
+}
