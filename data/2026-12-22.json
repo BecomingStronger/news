@@ -1,0 +1,317 @@
+{
+ "schema": 1,
+ "day": "2026-12-22",
+ "verified": "2026-12-22 07:38 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:38",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Congress sends AI-chip export controls to the President",
+   "text": [
+    "The House passed the export-control package 331-0 on Monday, one day after the Senate passed it by unanimous consent. The Hill says that it gives Congress more oversight of chip export decisions, restricts sales of high-end chipmaking tools overseas, and requires a mechanism against illegal diversion of restricted chips. It also has measures on the distillation of leading AI models and on penalties. The Guardian says that it is unclear whether President Trump will sign it, and that China warned of \"resolute measures.\""
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+     "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+     "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
+     "lean": "Right"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+     "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+     "lean": "Left"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "House passes chip export bills, sending to Trump’s desk",
+     "url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
+     "lean": "Center"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The Guardian makes the vote a rebuke of the President, Fox News makes it a strike at China, and AP puts the Nvidia hearings in its headline.",
+   "market": {
+    "text": "[Will Trump veto another bill by February 1, 2027?](https://polymarket.com/event/will-trump-veto-another-bill-by-february-1-2027) on Polymarket: 47% (+1.5 points in 24 h).",
+    "question": "Will Trump veto another bill by February 1, 2027?",
+    "url": "https://polymarket.com/event/will-trump-veto-another-bill-by-february-1-2027",
+    "venue": "Polymarket",
+    "percent": 47.0,
+    "change": "+1.5 points in 24 h",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "Fox News says that the package \"blocks\" sales of the most advanced AI chips to China for at least 18 months. Roll Call says that the new language is a \"presumption of denial\" that the Commerce Department could waive, and that it replaced a ban in an earlier version."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/"
+    ],
+    [
+     "Roll Call",
+     "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "A drone strike in Iraq kills three Iranians and a militia commander",
+   "text": [
+    "A drone hit a car on Monday in Iraq's Dhi Qar province, on the highway that links Basra with Baghdad. Iraqi officials told AP that it killed a commander of the Iran-backed Kataib Hezbollah militia and three Iranian advisers linked to the Revolutionary Guard. AP says that the US has not claimed the strike. NBC News says that an American official confirmed a US airstrike. Iran's security chief promised \"painful retaliation,\" in AP's translation."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+     "url": "https://apnews.com/article/iran-iraq-us-drone-strike-hezbollah-militia-058cf9a85800b18c3d2d453c118da459",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "BBC",
+     "headline": "Iran blames US for deadly drone strike in Iraq",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+     "lean": "Center"
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+     "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Daily Caller",
+     "headline": "REPORT: US Forces Carry Out Strike In Iraq",
+     "url": "https://dailycaller.com/2026/12/21/us-forces-strike-iraq-donald-trump-centcom-iran-war",
+     "lean": "Lean Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "NBC News and The Daily Caller state or report a US strike in their headlines, while AP and BBC attribute the claim to Iran.",
+   "market": {
+    "text": "[US x Iran effective ceasefire continues through December 31, 2026?](https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-31-20261130) on Polymarket: 75% (-7.5 points in 24 h, +28 in 7 d).",
+    "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
+    "venue": "Polymarket",
+    "percent": 75.0,
+    "change": "-7.5 points in 24 h, +28 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "AP describes a war that \"subsided to a low-level conflict,\" and BBC says that Iran has been at war with the US and Israel since February. The market asks about an \"effective ceasefire.\" A high price there does not mean that the strikes have stopped."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/iran-iraq-us-drone-strike-hezbollah-militia-058cf9a85800b18c3d2d453c118da459"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
+    ],
+    [
+     "The Daily Caller",
+     "https://dailycaller.com/2026/12/21/us-forces-strike-iraq-donald-trump-centcom-iran-war"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "More US personnel go to Guantanamo as threats against Cuba increase",
+   "text": [
+    "The administration plans to send more personnel and resources to the Guantanamo Bay naval base for military exercises, American officials told AP. The base already has about 3,000 US military personnel. A US official said that no decision has been made on military action against Cuba. Asked on Friday about a coup effort, President Trump said that \"there are some that are going to topple.\""
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
+     "url": "https://apnews.com/article/cuba-guantanamo-bay-rubio-trump-havana-b6bccd3040fc57fa1ccf8023ee34b009",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Escalating US threats against Cuba raise fears of surprise attack",
+     "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+     "lean": "Left"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Meeks accuses Trump admin of plotting ‘illegal and unnecessary’ military operation in Cuba",
+     "url": "https://thehill.com/homenews/house/6295505-meeks-accuses-trump-cuba-plot/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "US Military Buildup Raises Prospect of Holiday Strike on Cuba",
+     "url": "https://www.newsmax.com/newsfront/cuba-trump-invasion/2026/12/21/id/1280343",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The Guardian and Newsmax both put a possible attack in the headline, AP leads with the troop movement, and The Hill leads with the accusation from Representative Meeks.",
+   "market": {
+    "text": "[US strike on Cuba by December 31?](https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31) on Polymarket: 9.3% (-0.9 points in 24 h, +0.1 in 7 d).",
+    "question": "US strike on Cuba by December 31?",
+    "url": "https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31",
+    "venue": "Polymarket",
+    "percent": 9.3,
+    "change": "-0.9 points in 24 h, +0.1 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The Guardian says that the deployment is far smaller than the one before the January raid on Venezuela, and that it appears no order has been given."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/cuba-guantanamo-bay-rubio-trump-havana-b6bccd3040fc57fa1ccf8023ee34b009"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6295505-meeks-accuses-trump-cuba-plot/"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Israel's new prime minister meets President Trump in Florida",
+   "text": [
+    "Gadi Eisenkot meets President Trump on Tuesday for the first time since he took power 12 days ago, with possible further strikes against Iran at the top of the agenda, BBC says. Asked if Israel would halt targeted strikes in Gaza, Eisenkot answered \"No,\" according to Israeli media that Al Jazeera cites. AP reports at least 1,817 Palestinians killed in Gaza since the ceasefire."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cmn003y2p407o"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/eisenkot-trump-gaza-florida-december-22-2026-f4588a3c3f08d6a562619f0c82bbe310"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "China confirms three MERS cases, its first since 2015",
+   "text": [
+    "China confirmed three cases of Middle East respiratory syndrome in Urumqi, and one patient, a 79-year-old woman, died on December 2. None of the patients reported contact with camels, the primary source of human infection, and the source is unknown. Of 367 traced contacts, 281 had completed 14 days of observation by December 16 with no further infections found."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/healthcare/6295403-middle-east-respiratory-syndrome-china-world-health-organization-case/"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Kansas unemployment system still offline after a cyberattack.",
+   "text": "Governor Laura Kelly issued a disaster declaration and an executive order on Monday that let the state accept backdated claims. People with existing claims can file missed weekly certifications, but new claims still cannot be filed. Why it matters here: anyone who filed a claim between July 1, 2018, and December 9, 2026, may have had information leaked, and the state will send letters by mail to those possibly affected.",
+   "sources": [
+    [
+     "Kansas Reflector",
+     "https://kansasreflector.com/2026/12/21/officials-offer-way-to-file-weekly-kansas-unemployment-claims-after-cyberattack/"
+    ]
+   ]
+  },
+  {
+   "headline": "Hy-Vee to buy 11 McKeever's grocery stores.",
+   "text": "The deal includes 10 Price Chopper stores and the McKeever's Market & Eatery in Lenexa. Hy-Vee plans to spend more than $80 million to remodel and rebrand them as Hy-Vee stores. Why it matters here: McKeever's employs approximately 1,000 people, who will be offered the opportunity to become Hy-Vee employees. Completion is expected in February.",
+   "sources": [
+    [
+     "KCUR",
+     "https://www.kcur.org/news/2026-12-21/kansas-city-supermarket-hyvee-pricechopper-mckeevers"
+    ]
+   ]
+  },
+  {
+   "headline": "New police chief sworn in.",
+   "text": "Doug Niemeier replaced Stacey Graves on Monday as chief of the Kansas City, Missouri, police. The department has recorded 128 homicides so far in 2026, after 139 in 2025 and 182 in 2023. Why it matters here: he says that more plans to lower violent crime will come in the next six months.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri/kansas-city/new-kansas-city-missouri-police-chief-says-relationships-will-be-key-to-his-success"
+    ]
+   ]
+  },
+  {
+   "headline": "Overland Park considers one citywide trash contract.",
+   "text": "A city study found that some residents who contract individually pay more than twice as much as those in neighborhoods with HOA contracts. HOAs could opt out. Why it matters here: the council could adopt the plan at a public hearing on February 1, 2027, and collection could begin in January 2029 at the earliest.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/johnson-county/overland-park-considers-citywide-trash-collection-to-improve-costs-quality-of-service"
+    ]
+   ]
+  },
+  {
+   "headline": "Medicaid work rules start January 1.",
+   "text": "Missouri adults in the expansion group must document 80 hours of work, school or volunteer time each month, and renew every six months. Why it matters here: more than 47,000 people in Jackson County are in that group.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/21/kansas-city-leaders-worry-that-people-will-lose-medicaid-next-year/"
+    ]
+   ]
+  }
+ ]
+}
