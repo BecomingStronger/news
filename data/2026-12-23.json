@@ -1,0 +1,288 @@
+{
+ "schema": 1,
+ "day": "2026-12-23",
+ "verified": "2026-12-23 07:37 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:37",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "President Trump signals doubt about the chip export bill",
+   "text": [
+    "President Trump said that the export-control package on his desk would \"likely cause a large-scale trade war, and worse.\" He did not say if he will sign it. Axios says that a key index of chip stocks fell nearly 5% on Tuesday, and that he has until the end of the year to act. Reuters, as Axios relays it, reports that Chinese officials are considering an outright ban on rare earth exports if the package becomes law."
+   ],
+   "frames": [
+    {
+     "outlet": "Axios",
+     "headline": "Trump warns China chip curbs could force trade war, hinting at veto",
+     "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "New York Post",
+     "headline": "Trump balks at signing AI chip export restrictions bill, warns of ‘large-scale trade war’",
+     "url": "https://nypost.com/2026/12/23/us-news/trump-balks-at-signing-ai-chip-export-restrictions-bill-warns-of-large-scale-trade-war/",
+     "lean": "Right"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Trump warns chip export bill could drive stocks down ‘substantially’",
+     "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "China vows retaliation for new U.S. curbs on exports of advanced computer chips",
+     "url": "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/",
+     "lean": "Lean Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "Axios reads the remarks as a veto hint, The Hill leads with stock prices, and The Washington Times leads with China's answer.",
+   "market": {
+    "text": "[Will Trump veto another bill by February 1, 2027?](https://polymarket.com/event/will-trump-veto-another-bill-by-february-1-2027) on Polymarket: 63% (+13.5 points in 24 h).",
+    "question": "Will Trump veto another bill by February 1, 2027?",
+    "url": "https://polymarket.com/event/will-trump-veto-another-bill-by-february-1-2027",
+    "venue": "Polymarket",
+    "percent": 63.0,
+    "change": "+13.5 points in 24 h",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The market counts a veto of any bill, not only this one. The outlets also disagree about an override: see the last section."
+    }
+   ],
+   "sources": [
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+    ],
+    [
+     "New York Post",
+     "https://nypost.com/2026/12/23/us-news/trump-balks-at-signing-ai-chip-export-restrictions-bill-warns-of-large-scale-trade-war/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Russian strikes kill 16 in Ukraine before a Christmas ceasefire",
+   "text": [
+    "An attack that started late Tuesday killed 16 people across Ukraine, AP says in a breaking update. One ballistic missile killed five people in Kyiv on Wednesday, the city administration said. Seven people died in Zaporizhzhia, among them a mother and her two daughters, ages 11 and 13. Kyiv authorities said that 360,000 families were left without power. The first of three 48-hour ceasefires starts on Wednesday night, and Kremlin spokesman Dmitry Peskov said that the agreement still stands. Moscow says that it hit military targets and intercepted 852 Ukrainian drones overnight."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
+     "url": "https://apnews.com/article/russia-ukraine-war-kyiv-missiles-attack-16ed459d78e231239a6012df8f8ef2d6",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Russian Attacks Kill 7 in Ukraine Hours Before Christmas Truce",
+     "url": "https://www.newsmax.com/newsfront/truce-russia-ukraine/2026/12/22/id/1280478",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "The three headlines name Russia as the attacker and put the strikes next to the truce. The death counts in the headlines are older than AP's count of 16.",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by March 31, 2027?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027) on Polymarket: 15.5% (+1 point in 24 h, +2.5 in 7 d).",
+    "question": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 15.5,
+    "change": "+1 point in 24 h, +2.5 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-kyiv-missiles-attack-16ed459d78e231239a6012df8f8ef2d6"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Trump and Eisenkot: \"no immediate plan\" to strike Iran",
+   "text": [
+    "After his first meeting with Israeli Prime Minister Gadi Eisenkot, President Trump said that the two have \"no immediate plan\" for new military action against Iran. He also said that Israel does not need American military aid anymore. The Washington Times says that he did not state whether payments stop at the end of this year or continue until the agreement expires in September 2028."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Trump says he and Israel’s Eisenkot have ‘no immediate plan’ for new military action against Iran",
+     "url": "https://apnews.com/article/trump-eisenkot-israel-iran-gaza-syria-661aee895953eaab69243c6b619f54e3",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "Eisenkot can't sway Trump from ending Israel's military aid: 'They don't need it anymore'",
+     "url": "https://www.washingtontimes.com/news/2026/dec/22/eisenkot-cant-sway-trump-ending-us-military-aid-israel-dont-need/",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "BBC",
+     "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+     "lean": "Center"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "AP and BBC lead with restraint on Iran, and The Washington Times leads with the end of the aid.",
+   "market": {
+    "text": "[US x Iran effective ceasefire continues through December 31, 2026?](https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-31-20261130) on Polymarket: 75% (-1 point in 24 h, +28.5 in 7 d).",
+    "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
+    "venue": "Polymarket",
+    "percent": 75.0,
+    "change": "-1 point in 24 h, +28.5 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "\"No immediate plan\" has a short life. Trump also said that \"we're going to make a decision\" if Iran does not \"virtually surrender.\""
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/trump-eisenkot-israel-iran-gaza-syria-661aee895953eaab69243c6b619f54e3"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/22/eisenkot-cant-sway-trump-ending-us-military-aid-israel-dont-need/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Somali refugees get a February 15 deadline, and groups sue",
+   "text": [
+    "Homeland Security Secretary Markwayne Mullin wrote that Somali nationals with refugee status have until February 15 to leave with $3,000 and a free flight, or \"face immediate deportation and removal.\" The decision affects more than 4,400 people without green cards, and advocates say that many lack them because the administration stopped processing them. Three groups sued in Boston on Tuesday, and the White House says that a \"persistent terrorist threat\" comes from Somalia."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/somali-refugee-deportation-trump-lawsuit-2df3232a2da86bcb67853ff020ecdc5f"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Trump's library foundation agrees to buy the Red Cross headquarters",
+   "text": [
+    "The General Services Administration agreed to sell the property near the White House to the foundation for $25 million, and Trump says that he would donate the building to the government. The Red Cross president sees \"no legal basis\" for a sale, and the agency says that it followed all applicable laws. Senator Chuck Schumer says that the sale does not close for 90 days and that the Senate will investigate it."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/trump-library-red-cross-headquarters-sale-27a6939aa3258be9dc492d9846bba645"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6298255-trump-red-cross-sale-backlash/"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Missouri uses AI tools for its Medicaid work checks.",
+   "text": "From January 1, adults in the expansion group must show at least $580 of income or 80 hours of work, school, caregiving or volunteering a month. The state will check income twice a year, up from once. Why it matters here: Missouri is one of 12 states that declined a six-month grace period. A September analysis found that 92% of the Missourians who lost coverage at renewal lost it for procedural reasons, such as incomplete paperwork.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/23/missouri-is-leaning-on-ai-for-new-medicaid-requirements-patients-have-a-lot-riding-on-if-it-works/"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas pays unemployment benefits again.",
+   "text": "The state paid more than $2.5 million to 2,930 claimants on Monday, the first payments since the cyberattack. Why it matters here: many people still cannot file new claims, and the department hopes to restore claims by phone on Wednesday, December 23.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas-resumes-unemployment-benefit-payments-after-ai-driven-cyberattack"
+    ]
+   ]
+  },
+  {
+   "headline": "Missouri leaders want to end the state grocery tax.",
+   "text": "Governor Mike Kehoe and more than a dozen lawmakers promise to reduce or end the 1.225% tax next year. Why it matters here: the end of the tax could cost public schools $190 million annually, and the bills disagree on whether to replace that money. Most of them leave local grocery taxes in place.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/23/push-to-end-missouris-grocery-tax-raises-questions-about-school-funding/"
+    ]
+   ]
+  },
+  {
+   "headline": "Bryant School goes to the City Council on a 2-2 vote.",
+   "text": "The City Plan Commission split on historic status for the 1915 building, which Kansas City Public Schools says would likely need demolition for single-family homes. Why it matters here: the same meeting approved Broadway Towers, a plan for about 380 residential units and a hotel at 1608 Broadway Blvd. The report gives no council date.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/22/kansas-city-plan-commission-deadlocks-on-preservation-designation-for-bryant-school/"
+    ]
+   ]
+  },
+  {
+   "headline": "Jackson County's arson task force files more cases.",
+   "text": "The county prosecutor filed 26 arson cases this year, double the number in 2024. The Olive Park apartments had 30 arsons in 2026. Why it matters here: Prosecutor Melesa Johnson says that the increase shows more referrals and not more arsons, and that it is too early to know if the task force will reduce the fires.",
+   "sources": [
+    [
+     "KCUR",
+     "https://www.kcur.org/news/2026-12-23/kansas-city-arson-task-force-jackson-county"
+    ]
+   ]
+  }
+ ]
+}
