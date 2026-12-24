@@ -1,0 +1,318 @@
+{
+ "schema": 1,
+ "day": "2026-12-24",
+ "verified": "2026-12-24 14:17 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "14:17",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Trump says he will sign the chip bill as the trade truce gets six more months",
+   "text": [
+    "President Trump told NBC News on Thursday that he will sign the bill that curbs exports of advanced chips to countries such as China. \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" he said. One day earlier, his administration announced that the trade truce with China will last until July 10, 2027. It was set to expire on January 10. China's Foreign Ministry says that the bill \"seriously undermines bilateral relations,\" and Beijing has warned of possible countermeasures."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "US and China agree to extend trade truce by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "US, China extend trade truce but Trump says he’ll let controls on computer chip exports become law",
+     "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Daily Wire",
+     "headline": "U.S. And China Extend Trade Truce Until July",
+     "url": "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july",
+     "lean": "Right"
+    },
+    {
+     "outlet": "Just the News",
+     "headline": "Trump says he'll sign chip export control bill despite his concerns of possible trade war with China",
+     "url": "https://justthenews.com/politics-policy/all-things-trump/trump-says-hell-sign-chip-export-control-bill-despite-his-concerns",
+     "lean": "Lean Right"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "The outlets differ on which half of the news leads, the truce or the bill, and not on the facts.",
+   "market": {
+    "text": "[China Chip Manufacturing Export Restrictions become law by June 30, 2027?](https://polymarket.com/event/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt/china-chip-manufacturing-export-restrictions-become-law-by-june-30-2027) on Polymarket: 87% (+7.5 points in 24 h, +23.5 in 7 d).",
+    "question": "China Chip Manufacturing Export Restrictions become law by June 30, 2027?",
+    "url": "https://polymarket.com/event/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt/china-chip-manufacturing-export-restrictions-become-law-by-june-30-2027",
+    "venue": "Polymarket",
+    "percent": 87.0,
+    "change": "+7.5 points in 24 h, +23.5 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The BBC and Daily Wire articles still describe the signature as undecided. The interview is newer. The bill is not law yet: CBS News quotes Trump that he will sign it \"soon, as it gets sent to me.\""
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061"
+    ],
+    [
+     "The Daily Wire",
+     "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july"
+    ],
+    [
+     "Just the News",
+     "https://justthenews.com/politics-policy/all-things-trump/trump-says-hell-sign-chip-export-control-bill-despite-his-concerns"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Christmas ceasefire in Ukraine stops the long-range strikes, not the front",
+   "text": [
+    "A two-day ceasefire started at 11:01 p.m. on Wednesday, hours after a Russian barrage killed 17 people. President Zelenskyy says that Russia has launched no missiles, long-range drones or glide bombs since then. He also says that drones, artillery and firearms have killed and wounded people near the front. Russia's Defense Ministry accuses Ukrainian forces of attacks on its positions, and President Putin calls any violations \"minor.\" AP could not verify the claims of either side. The truce expires on Christmas Day, and two more are planned for New Year's and Orthodox Christmas."
+   ],
+   "frames": [
+    {
+     "outlet": "DW",
+     "headline": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+     "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Ukraine and Russia Trade Accusations of Violating Christmas Ceasefire",
+     "url": "https://www.breitbart.com/europe/2026/12/24/ukraine-and-russia-trade-accusations-of-violating-christmas-ceasefire/",
+     "lean": "Right"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’",
+     "url": "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/",
+     "lean": "Center"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The split does not follow political lean. DW leads with a truce that holds, and AP and Breitbart lead with the violations.",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by March 31, 2027?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027) on Polymarket: 14.5% (-1.5 points in 24 h, +1 in 7 d).",
+    "question": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 14.5,
+    "change": "-1.5 points in 24 h, +1 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/europe/2026/12/24/ukraine-and-russia-trade-accusations-of-violating-christmas-ceasefire/"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "A judge pauses the plan to deport Somali refugees",
+   "text": [
+    "U.S. District Judge Myong Joun granted an administrative stay of the plan through January 8. It covers more than 4,400 Somalis who were admitted as refugees and do not have green cards. The organizations that sued argue that the plan violates equal protection and due process. The State Department says that Somali nationals are \"inherently impossible to screen or vet properly.\""
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+     "url": "https://apnews.com/article/somali-refugee-deportation-trump-lawsuit-b6982120b90b63ef9fd8cea44a8d3706",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Reason",
+     "headline": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
+     "url": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Biden Judge Blocks State Department from Deporting 4,400 Somali Refugees",
+     "url": "https://www.breitbart.com/politics/2026/12/23/biden-judge-blocks-state-department-from-deporting-4400-somali-refugees/",
+     "lean": "Right"
+    },
+    {
+     "outlet": "The Daily Wire",
+     "headline": "Biden-Appointed Judge Puts Hold On Trump’s Somali Deportation Plan",
+     "url": "https://www.dailywire.com/news/biden-appointed-judge-puts-hold-on-trumps-somali-deportation-plan",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "High",
+   "divergence_text": "The two right-leaning headlines identify the judge by the president who chose him. Reason's headline blames the administration, because many of these refugees lack green cards after it stopped processing them.",
+   "market": null,
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "An administrative stay holds the plan in place while the court reads the arguments. It does not decide if the plan is legal."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/somali-refugee-deportation-trump-lawsuit-b6982120b90b63ef9fd8cea44a8d3706"
+    ],
+    [
+     "Reason",
+     "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/23/biden-judge-blocks-state-department-from-deporting-4400-somali-refugees/"
+    ],
+    [
+     "The Daily Wire",
+     "https://www.dailywire.com/news/biden-appointed-judge-puts-hold-on-trumps-somali-deportation-plan"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Pentagon studies military options against Cuba",
+   "text": [
+    "The Hill reports that the Pentagon is deliberating several options and will send hundreds of Marines to Guantanamo Bay in the next few weeks for training exercises. A former senior intelligence official told The Hill that there is \"no plan for an imminent invasion/military operation.\" Republican Senator Jerry Moran says that Cuba is not an imminent threat and that military action needs authorization from Congress."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[US strike on Cuba by December 31?](https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31) on Polymarket: 7.5% (-2.9 points in 24 h, +0.7 in 7 d).",
+    "question": "US strike on Cuba by December 31?",
+    "url": "https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31",
+    "venue": "Polymarket",
+    "percent": 7.5,
+    "change": "-2.9 points in 24 h, +0.7 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "A suicide bomber kills at least 27 at a funeral in Pakistan",
+   "text": [
+    "The attack occurred on Thursday in the village of Qambar Khel, in the northwestern province that borders Afghanistan. NPR's report gives at least 27 dead and approximately 20 wounded, and an emergency services spokesman said that the toll was likely to rise. No group claimed the attack immediately, and the Pakistani Taliban denied involvement."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "The Kansas unemployment breach reaches back to 2018.",
+   "text": "The governor's office says that names, Social Security numbers and banking information were likely exposed. The state has paid $2.6 million to 2,930 claimants, but some people still wait. Why it matters here: an emergency order lets the state accept backdated claims when the system fully returns. A person who filed in Kansas since 2018 has a reason to freeze their credit.",
+   "sources": [
+    [
+     "Kansas Reflector",
+     "https://kansasreflector.com/2026/12/23/some-kansans-go-without-unemployment-payments-ahead-of-holidays-as-state-recovers-from-data-breach/"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas City has a new police chief.",
+   "text": "Doug Niemeier was sworn in on Monday after 31 years in the force. Why it matters here: Council member Johnathan Duncan says that the city paid more than $10 million in police settlements last year and predicts another $10 million this coming fiscal year. He also says that council members are not briefed on the settlements.",
+   "sources": [
+    [
+     "KCUR",
+     "https://www.kcur.org/podcast/up-to-date/2026-12-23/kansas-citys-new-police-chief-has-supporters-and-critics-heres-where-they-agree"
+    ]
+   ]
+  },
+  {
+   "headline": "A Wyandotte County state senator is charged with insurance fraud.",
+   "text": "The felony complaint says that David Haley, a Democrat, submitted or arranged a false claim statement around December 29, 2021. Why it matters here: he represents the northern neighborhoods of Kansas City, Kansas. The complaint does not name the insurer or say what was false.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/24/kansas-state-sen-david-haley-charged-with-felony-insurance-fraud/"
+    ]
+   ]
+  },
+  {
+   "headline": "The reparations commission nears its final report.",
+   "text": "The City Council is to receive the recommendations early next spring. Why it matters here: voters elect a council in April, and the commission refused its research team's request for more time. It still needs money for a legal review. The source is an opinion column.",
+   "sources": [
+    [
+     "Flatland",
+     "https://flatlandkc.org/news-issues/kc-reparations-work-extends-beyond-money/"
+    ]
+   ]
+  },
+  {
+   "headline": "Head Start rules are final, without the changes that local centers feared.",
+   "text": "An English-only mandate and a 5% cap on administrative spending did not survive. Why it matters here: El Centro and Mattie Rhodes say that they feel relief. Some new requirements take effect on February 9, 2027.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri/clay-county/head-start-program-changes-finalized-kansas-city-organizations-react-to-new-federal-rules"
+    ]
+   ]
+  },
+  {
+   "headline": "Amazon drones now deliver in parts of Leawood.",
+   "text": "The service started on Thursday and carries packages of up to 5 pounds. Why it matters here: the city does not control the flight paths, and residents can hear the drones even if their address is not eligible.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/24/amazon-expands-drone-delivery-portions-leawood/"
+    ]
+   ]
+  }
+ ]
+}
