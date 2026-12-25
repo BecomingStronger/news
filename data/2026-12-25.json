@@ -1,0 +1,298 @@
+{
+ "schema": 1,
+ "day": "2026-12-25",
+ "verified": "2026-12-25 07:38 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:38",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "The Christmas truce in Ukraine nears its end, with no extension agreed",
+   "text": [
+    "The ceasefire was scheduled to run until 11:01 p.m. on Friday. Ukrainian police say that Russian attacks on Christmas Eve killed two people and wounded six in the Donetsk region. A Moscow-installed official says that a Ukrainian drone wounded a 15-year-old boy. President Zelenskyy said on Thursday that Moscow had held off on long-range strikes, and he proposed one unbroken truce through the holidays. The Kremlin says that it has received no \"concrete proposals.\" Two more 48-hour pauses are planned, from December 31 and from January 6."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+     "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-b2d225c16d8643a3b0d788f915843cb0",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "DW",
+     "headline": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+     "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Daily Caller",
+     "headline": "REPORT: Trump’s Christmas Truce Between Russia, Ukraine Crumbles Within Hours",
+     "url": "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’",
+     "url": "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/",
+     "lean": "Center"
+    }
+   ],
+   "divergence": "High",
+   "divergence_text": "The same reports support \"largely holding\" at DW and \"crumbles\" at The Daily Caller.",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by March 31, 2027?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027) on Polymarket: 15.5% (+0.5 points in 24 h, +1 in 7 d).",
+    "question": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 15.5,
+    "change": "+0.5 points in 24 h, +1 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "Russia's Defense Ministry counts 3,210 Ukrainian violations in 24 hours. AP could not verify the claims."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-b2d225c16d8643a3b0d788f915843cb0"
+    ],
+    [
+     "The Daily Caller",
+     "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "China threatens countermeasures against the chip bill",
+   "text": [
+    "China's Foreign Ministry says that it \"will take resolute countermeasures\" if the bill goes forward. President Trump repeated that he will sign it, and the deadline is January 1. The bill bars sales of the most sophisticated AI chips, including Nvidia's Blackwell, to Chinese companies. Nvidia's H200 could still be sold after at least 15 days' notice to Congress. Exporters would have to track where advanced chips go. Japan and the Netherlands object to parts of the bill."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "China threatens reprisals as Trump says he'll sign chip controls law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "Trump to sign AI chip export ban despite his fears of renewed trade war with China",
+     "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Trump says he will sign export control bill despite reservations",
+     "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
+     "lean": "Center"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "\"Curbs\" and \"ban\" differ in strength, and the bill contains the two: a ban for the top tier and a notice rule for the tier below.",
+   "market": {
+    "text": "[China Chip Manufacturing Export Restrictions become law by June 30, 2027?](https://polymarket.com/event/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt/china-chip-manufacturing-export-restrictions-become-law-by-june-30-2027) on Polymarket: 90% (+22 points in 24 h, +29 in 7 d).",
+    "question": "China Chip Manufacturing Export Restrictions become law by June 30, 2027?",
+    "url": "https://polymarket.com/event/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt/china-chip-manufacturing-export-restrictions-become-law-by-june-30-2027",
+    "venue": "Polymarket",
+    "percent": 90.0,
+    "change": "+22 points in 24 h, +29 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The signature will not settle how strict the controls are. The BBC quotes Trump that \"a lot of the details are up to the president.\""
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The military will fly more deportation missions, memos show",
+   "text": [
+    "A Pentagon memo approves 800 flight hours through September 2027. It permits up to six domestic flights a week at the Pentagon's cost and up to three a week from Texas to Honduras that Homeland Security must repay. A separate September memo, which AP obtained, permits up to 5,000 National Guard troops to give administrative support at ICE facilities. The Pentagon says that it does not comment on leaked documents."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+     "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Hegseth approves Pentagon assistance to ICE for deportation flights",
+     "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Hegseth Helps DHS Mullin Accelerate Deportations",
+     "url": "https://www.breitbart.com/economy/2026/12/24/hegseth-helps-mullin-expand-deportations/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "AP stresses a military role larger than was known. Breitbart calls the agreement small but useful, and does not mention the National Guard memo.",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/economy/2026/12/24/hegseth-helps-mullin-expand-deportations/"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Finland says that it probably shot down a Russian cruise missile",
+   "text": [
+    "President Stubb says that the object that fighter jets shot down on Wednesday was \"highly likely\" a Kh-101 cruise missile with explosives. He sees \"no reason to believe\" so far that it was a deliberate act against Finland, and the investigation continues. A Finnish air force commander said that it was believed to be the first time since World War II that Finland opened fire on a hostile target within its borders."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Another NATO Article 4 invocation by March 31, 2027?](https://polymarket.com/event/another-nato-article-4-byptptpt-20260726214235871/another-nato-article-4-invocation-by-march-31-2027) on Polymarket: 13% (+4 points in 24 h, -6.5 in 7 d). Thin market.",
+    "question": "Another NATO Article 4 invocation by March 31, 2027?",
+    "url": "https://polymarket.com/event/another-nato-article-4-byptptpt-20260726214235871/another-nato-article-4-invocation-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 13.0,
+    "change": "+4 points in 24 h, -6.5 in 7 d",
+    "thin": true
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/finland-russia-missile-ukraine-nato-bb36b7a2ce3ce3b6762454b486165257"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Trump gives a timeline of weeks for a decision on Cuba",
+   "text": [
+    "\"We don't know, but over the next couple of weeks we'll figure it out,\" the president told NBC about military action. Senator Jack Reed, who will lead the Armed Services Committee, says that Cuba is no imminent threat and that Congress must authorize an operation. Hundreds of Marines go to Guantanamo Bay in the next few weeks for training exercises."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[US strike on Cuba by December 31?](https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31) on Polymarket: 8.2% (+0.4 points in 24 h, -1.4 in 7 d).",
+    "question": "US strike on Cuba by December 31?",
+    "url": "https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31",
+    "venue": "Polymarket",
+    "percent": 8.2,
+    "change": "+0.4 points in 24 h, -1.4 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "An inmate released about 45 others from their cells at the Jackson County Detention Center.",
+   "text": "The sheriff's office says that the inmate gained access to a control panel. The others refused to return, broke windows and damaged the housing unit. Three inmates and one corrections officer had minor injuries. Why it matters here: the open question is how an inmate reached the controls. A formal investigation will look into it.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/25/inmate-releases-about-45-others-cells-jackson-county-detention-center-housing-unit-damaged/"
+    ]
+   ]
+  },
+  {
+   "headline": "The next Kansas governor keeps nine agency leaders.",
+   "text": "Governor-elect Cindy Holscher retains the heads of labor, transportation and the Highway Patrol, among others. Why it matters here: Labor Secretary Amber Shultz stays in charge while the state [recovers from the breach](https://kansasreflector.com/2026/12/23/some-kansans-go-without-unemployment-payments-ahead-of-holidays-as-state-recovers-from-data-breach/) of its unemployment system. The inauguration is on January 11.",
+   "sources": [
+    [
+     "Kansas Reflector",
+     "https://kansasreflector.com/2026/12/24/kansas-gov-elect-cindy-holscher-retains-nine-executives-from-kelly-administration/"
+    ]
+   ]
+  },
+  {
+   "headline": "Missouri keeps its limits on marijuana licenses.",
+   "text": "Regulators issued 42 microbusiness licenses in December and want to see their effect first. The state will eventually have 144. Why it matters here: stores can no longer sell most intoxicating hemp products outside the marijuana system. A violation could bring a $5,000 fine per transaction and a felony charge.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/24/why-missouri-is-keeping-its-marijuana-license-caps-in-place/"
+    ],
+    [
+     "Missouri Independent on hemp",
+     "https://missouriindependent.com/2026/12/24/repub/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/"
+    ]
+   ]
+  },
+  {
+   "headline": "A Wyandotte County group asks for better police response to mental health calls.",
+   "text": "Justice for Wyandotte supports a widow who called 911 in Kansas City, Kansas, before her husband died by suicide in November. Officers came, stayed a short time and left. They later arrested her and two of her adult children for interference. Why it matters here: an advocate says that the department has three officers trained for these calls, too few to cover all hours.",
+   "sources": [
+    [
+     "Kansas Reflector",
+     "https://kansasreflector.com/2026/12/24/kansas-city-organization-supports-traumatized-widow-calls-for-increased-mental-health-resources/"
+    ]
+   ]
+  },
+  {
+   "headline": "Gas costs 50 cents more than last Christmas.",
+   "text": "AAA puts the national average at $3.35 a gallon, down from $3.61 a month ago. Why it matters here: the 2026 average of $3.84 is 12 cents below the record from 2022. The report gives no separate price for the metro area.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/wyandotte-county/gas-prices-50-cents-higher-this-christmas-near-record-yearly-high"
+    ]
+   ]
+  }
+ ]
+}
