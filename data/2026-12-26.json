@@ -1,0 +1,293 @@
+{
+ "schema": 1,
+ "day": "2026-12-26",
+ "verified": "2026-12-26 07:41 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:41",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "A US warship is filmed off Cuba and tanker aircraft reach Florida while Trump weighs a strike",
+   "text": [
+    "Cruise passengers filmed the USS Hershel \"Woody\" Williams off eastern Cuba on Thursday. Southern Command says that it is conducting training in the Caribbean. The UK Defence Journal, which uses open-source flight tracking, says that at least 16 refuelling tankers reached Florida in 24 hours. The aviation regulator also [extended reroutes](https://tribune.com.pk/story/2647493/citing-unspecified-special-operations-us-aviation-regulator-reroutes-south-florida-bound-flight-cuba) of flights to South Florida until 9pm Saturday for unspecified \"special operations.\" President Trump has said that he will decide in the \"next couple of weeks.\" Republican Senator Bill Cassidy says that a preemptive attack needs approval by Congress unless there is an imminent threat."
+   ],
+   "frames": [
+    {
+     "outlet": "The Hill",
+     "headline": "US Navy warship spotted off the coast of Cuba",
+     "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "ABC News",
+     "headline": "US warship spotted headed for Cuba",
+     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "US Warship Spotted Off Cuba as Strike Fears Grow",
+     "url": "https://www.newsmax.com/newsfront/navy-warship-cuba/2026/12/25/id/1280737",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "The headlines agree on the sighting. Newsmax puts the fear of a strike in its headline, and ABC News puts the military's training statement directly below its own.",
+   "market": {
+    "text": "[US strike on Cuba by December 31?](https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31) on Polymarket: 19.6% (+11.5 points in 24 h, +8 in 7 d).",
+    "question": "US strike on Cuba by December 31?",
+    "url": "https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31",
+    "venue": "Polymarket",
+    "percent": 19.6,
+    "change": "+11.5 points in 24 h, +8 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "[One aviation site](https://terminair.com/story/251885-faa-reroutes-south-florida-bound-flights-near-cuba) reports no official confirmation that links the flight notice to a possible military operation. The UK Defence Journal also cites a Wall Street Journal report that Trump has not decided and that several senior advisers urge caution."
+    }
+   ],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    ],
+    [
+     "UK Defence Journal",
+     "https://ukdefencejournal.org.uk/u-s-air-force-surges-air-force-tanker-aircraft-near-cuba/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Russia strikes Kyiv soon after the Christmas truce ends",
+   "text": [
+    "Mayor Vitali Klitschko reported a ballistic missile attack approximately an hour after the 48-hour truce ended on Friday night. Emergency services say that one person died and 13 were injured in the capital. A strike in Zaporizhzhia killed another man. Ukraine's air force counted 73 drones and 23 ballistic missiles, and says that it shot down 56 drones. Parts of Kyiv lost water. Russia says that it hit a power plant that supplied the Ukrainian military. Two more pauses are planned, from December 31 and from January 6."
+   ],
+   "frames": [
+    {
+     "outlet": "Bloomberg",
+     "headline": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+     "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+     "lean": "Right"
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+     "lean": "Lean Left"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "The three outlets name the same sequence. Fox News calls the truce \"Trump-brokered.\" NBC News adds that US interceptor stocks are low because of the war with Iran.",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by March 31, 2027?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027) on Polymarket: 12.5% (-3 points in 24 h, -3 in 7 d).",
+    "question": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 12.5,
+    "change": "-3 points in 24 h, -3 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "Ukraine's military reports 7,383 violations during the truce. NBC News also says that the truce \"had largely held with no reports of major assaults.\" The two statements can be true together."
+    }
+   ],
+   "sources": [
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Congo's Ebola outbreak passes 7,000 deaths",
+   "text": [
+    "The Health Ministry reports 7,021 deaths among 13,946 confirmed cases, up from 6,635 deaths on December 15. The Bundibugyo virus causes this outbreak, and it has no approved vaccine or specific treatment. Trials are underway. More than 130 attacks on health facilities have been reported since May. Four of the eight affected provinces have gone 42 days with no new confirmed case, and Kenya, Nigeria and Uganda are declared free of Ebola."
+   ],
+   "frames": [
+    {
+     "outlet": "DW",
+     "headline": "DR Congo: Ebola outbreak death toll tops 7,000",
+     "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+     "url": "https://apnews.com/article/congo-ebola-outbreak-d5c75fa14b524ec7af9db9d58806757c",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Ebola death toll surpasses 7,000 in DR Congo",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+     "lean": "Lean Left"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "AP puts the violence in its headline. DW and Al Jazeera report that more than 60% of deaths happen outside treatment centres.",
+   "market": {
+    "text": "[Ebola pandemic in 2027?](https://polymarket.com/event/ebola-pandemic-in-2027) on Polymarket: 6.5% (a new market: no change data yet).",
+    "question": "Ebola pandemic in 2027?",
+    "url": "https://polymarket.com/event/ebola-pandemic-in-2027",
+    "venue": "Polymarket",
+    "percent": 6.5,
+    "change": "a new market: no change data yet",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "",
+     "text": "*No right-leaning outlet among the feeds that this briefing reads covered this story.*"
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/congo-ebola-outbreak-d5c75fa14b524ec7af9db9d58806757c"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Trump doubts that Russia caused the Serbian factory blasts",
+   "text": [
+    "\"Why would it be Russia?\" the president asked on Thursday, and he said that the explosions could have been an accident. AP reports that US and allied intelligence agencies suspect Russian sabotage, but its two sources call the findings preliminary. The blasts on December 12 killed 20 people, and Serbian officials have not ruled out sabotage."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Serbia blames Russia for arms factory explosion by June 30, 2027?](https://polymarket.com/event/serbia-blames-arms-factory-explosion-on-russia-byptptpt) on Polymarket: 24.5% (-1 point in 24 h, +2.5 in 7 d).",
+    "question": "Serbia blames Russia for arms factory explosion by June 30, 2027?",
+    "url": "https://polymarket.com/event/serbia-blames-arms-factory-explosion-on-russia-byptptpt",
+    "venue": "Polymarket",
+    "percent": 24.5,
+    "change": "-1 point in 24 h, +2.5 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/trump-serbia-explosions-russia-sabotage-drones-583b23ec4ef260ee358d07103f3134a4"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Christmas storms cut power and delay flights",
+   "text": [
+    "At least 150,000 homes and businesses were without power on Christmas Day, mostly in Maine. More than 2,600 flights were delayed and 400 were cancelled as of Friday afternoon. Northern California, Washington and Oregon expected several inches of rain."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/holiday-travel-christmas-storms-0eebcec812ed50b7eaac1e8b51618dbe"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Records give a deputy's account of the shooting of an unarmed 19-year-old.",
+   "text": "Saveion McConnell of Lee's Summit ran from officers on May 1, was hit by a deputy's cruiser, and got up. A Lafayette County deputy then shot at him nine times. The deputy told investigators that he was \"100% confident\" that McConnell reached for a gun. No gun was found. Why it matters here: the records are the first time that the public hears from the deputy. Prosecutors filed no criminal charges, and the family continues to call for justice. KSHB got them through an open records request.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri/jackson-county/deputy-who-shot-killed-unarmed-lees-summit-man-speaks-for-the-first-time-in-newly-obtained-records"
+    ]
+   ]
+  },
+  {
+   "headline": "The sheriff promises steps after the jail incident.",
+   "text": "Sheriff Darryl Forté says that his office will act on the findings of the investigation into how an inmate reached a control panel on Thursday. Approximately 45 inmates left their cells at the Jackson County Detention Center. Three inmates and a corrections officer went to the hospital with minor injuries. Why it matters here: neither report gives a date for the findings.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/dozens-of-inmates-released-from-jackson-county-detention-center-cells-after-inmate-gained-access-control"
+    ],
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/26/4-injured-after-inmate-releases-about-45-others-cells-officials-say/"
+    ]
+   ]
+  },
+  {
+   "headline": "Christmas trees cannot go to Missouri landfills.",
+   "text": "Only natural trees and greenery are accepted for recycling. In Kansas City, the city's leaf and brush sites at 11660 N. Main St. and 10301 Raytown Road take them on January 2 and January 9. Why it matters here: Missouri Organic Recycling at 7700 E. U.S. 40 is open for them Monday to Saturday all year. Several suburbs accept only their own residents.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/25/recycle-your-christmas-tree-real-decor-metro-post-holiday-guide/"
+    ]
+   ]
+  },
+  {
+   "headline": "A 50-year-old Christmas dinner for older adults looks for a sponsor.",
+   "text": "Three churches host the dinner for 700 people, and volunteers deliver 400 more meals to people who cannot leave home. Why it matters here: organizer Richard White, a former Kansas City police officer, hopes to retire from his full-time job and could then pay less toward it. Preparation for next year starts in January.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas-city-senior-citizens-christmas-dinner-celebrates-50-years-of-bringing-people-together"
+    ]
+   ]
+  }
+ ]
+}
