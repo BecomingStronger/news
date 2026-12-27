@@ -1,0 +1,289 @@
+{
+ "schema": 1,
+ "day": "2026-12-27",
+ "verified": "2026-12-27 07:40 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:40",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Lawmakers from both parties warn Trump against an attack on Cuba",
+   "text": [
+    "House Minority Leader Hakeem Jeffries wrote on Saturday that the United States \"must NOT launch military action against Cuba.\" Republican Senator Rand Paul asked, \"Can we not start a new war please.\" On the same day, UN Ambassador Mike Waltz said that the Cuban regime is \"shaky\" and \"losing its footing.\" US Southern Command confirmed training events in the Caribbean, including near Guantanamo Bay. Over a dozen Air Force tankers flew to Florida on Friday and Saturday, according to [a Miami Herald report](https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/)."
+   ],
+   "frames": [
+    {
+     "outlet": "The Hill",
+     "headline": "Waltz says Cuba’s regime is ‘losing its footing, it’s shaky’",
+     "url": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+     "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+     "lean": "Right"
+    },
+    {
+     "outlet": "CBS News",
+     "headline": "U.S. lawmakers warn Trump against military action in Cuba",
+     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "lean": "Lean Left"
+    }
+   ],
+   "divergence": "High",
+   "divergence_text": "The outlets chose different events from the same day. Fox News leads with Waltz and does not mention the lawmakers' objections in that article. CBS News leads with the objections and puts Waltz near the end.",
+   "market": {
+    "text": "[US strike on Cuba by December 31?](https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31) on Polymarket: 11.9% (-7.1 points in 24 h, -0.9 in 7 d).",
+    "question": "US strike on Cuba by December 31?",
+    "url": "https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31",
+    "venue": "Polymarket",
+    "percent": 11.9,
+    "change": "-7.1 points in 24 h, -0.9 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The tanker flights and the warship are visible facts. The purpose is not known. A Pentagon official called the ship's presence \"a routine part of maintaining military readiness.\""
+    }
+   ],
+   "sources": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Israel kills Hezbollah's chief of staff near Beirut",
+   "text": [
+    "Hezbollah confirmed on Sunday that an Israeli strike south of Beirut killed Bilal Abu Issa. It is the first strike on a senior Hezbollah figure since Prime Minister Gadi Eisenkot took office on December 10. It is also the closest strike to Beirut since a US-brokered ceasefire in June. Hezbollah suspended its protests against the Lebanese government so that supporters can attend the funeral. Those protests started on December 1, because the government wants to disarm the group."
+   ],
+   "frames": [
+    {
+     "outlet": "DW",
+     "headline": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+     "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Fox News",
+     "headline": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+     "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "Fox News builds its report on Israeli statements and the \"immediate threat\" claim. Al Jazeera gives equal space to the crisis inside Lebanon. DW adds the Lebanese government's count of more than 4,300 people killed since March.",
+   "market": {
+    "text": "[Will Hezbollah target Israel by December 31, 2026?](https://polymarket.com/event/will-hezbollah-target-israel-byptptpt-20261126/will-hezbollah-target-israel-by-december-31-2026) on Polymarket: 21% (+16.2 points in 24 h, +16.6 in 7 d).",
+    "question": "Will Hezbollah target Israel by December 31, 2026?",
+    "url": "https://polymarket.com/event/will-hezbollah-target-israel-byptptpt-20261126/will-hezbollah-target-israel-by-december-31-2026",
+    "venue": "Polymarket",
+    "percent": 21.0,
+    "change": "+16.2 points in 24 h, +16.6 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "DW",
+     "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Russian attacks kill 10 in Ukraine, and neighbors report drones",
+   "text": [
+    "Four people died in the Donetsk region and four in the Kharkiv region, officials said on Sunday. The Zaporizhzhia and Ivano-Frankivsk regions each reported one death. A drone crashed in northern Moldova. Poland's defense minister said that a drone that crashed in the southeast was likely Russian, and that Ukraine's military had sent it off course. President Zelenskyy said that Ukraine hit a factory in Russia's Bryansk region with only domestic ballistic missiles, for the first time."
+   ],
+   "frames": [
+    {
+     "outlet": "The Hill",
+     "headline": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+     "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+     "url": "https://apnews.com/article/russia-ukraine-war-poland-drone-attack-9fd306598d2b106ded121d8a7ce0b11c",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Russian Attacks Kill 10 in Ukraine as European Nations Report Drone Crashes and Incursions",
+     "url": "https://www.newsmax.com/newsfront/Russia-Ukraine-War-Poland-Drone-Attack/2026/12/27/id/1280790",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "The Hill cites the AP report, and the Newsmax headline has the AP's words. Three headlines here are thus close to one source.",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by March 31, 2027?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027) on Polymarket: 11.5% (-1 point in 24 h, -4 in 7 d).",
+    "question": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 11.5,
+    "change": "-1 point in 24 h, -4 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-poland-drone-attack-9fd306598d2b106ded121d8a7ce0b11c"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Serbia votes for a president after the fall of Vucic's party",
+   "text": [
+    "Radomir Saicic, a 65-year-old chemistry academic on the Students List, is seen as the front-runner in Sunday's election. The student movement won the general election in October, and Aleksandar Vucic's party is boycotting this vote. Saicic wants the reforms that membership in the European Union needs, but he opposes sanctions on Russia."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Will Radomir Saičić receive 65% or more of the vote in the first round of the 2026 Serbian presidential election?](https://polymarket.com/event/serbia-presidential-election-first-round-radomir-saicic-vote-share/serbia-first-round-vote-share-radomir-saicic-65-plus) on Polymarket: 95.5% (+0.9 points in 24 h, -0.4 in 7 d).",
+    "question": "Will Radomir Saičić receive 65% or more of the vote in the first round of the 2026 Serbian presidential election?",
+    "url": "https://polymarket.com/event/serbia-presidential-election-first-round-radomir-saicic-vote-share/serbia-first-round-vote-share-radomir-saicic-65-plus",
+    "venue": "Polymarket",
+    "percent": 95.5,
+    "change": "+0.9 points in 24 h, -0.4 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723"
+    ],
+    [
+     "Bloomberg",
+     "https://www.bloomberg.com/news/articles/2026-12-27/serbia-votes-to-pick-president-as-protest-movement-extends-power"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "A nor'easter threatens the trip home for the East Coast",
+   "text": [
+    "About 62 million people from the Carolinas to Maine are under flood alerts, and the worst weather is expected from Sunday night into Monday. Between 1 and 3 inches of rain is possible across the region, with gusts near 70 mph possible along the immediate coast. More than 8,000 flights were delayed and more than 400 canceled as of Saturday night."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Missouri Medicaid has a new website, and old profiles do not transfer.",
+   "text": "DSS Connect launched on December 21 and replaces the FSD benefits portal. From January 1, adults in the expansion group must show at least $580 of income or 80 hours a month of work, school, caregiving or volunteering. Why it matters here: people who used the old portal must make a new profile before they can upload proof there. Disabled people, pregnant people and parents of children under 14 are among the exempt groups.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/23/missouri-is-leaning-on-ai-for-new-medicaid-requirements-patients-have-a-lot-riding-on-if-it-works/"
+    ]
+   ]
+  },
+  {
+   "headline": "A Kansas judge permits Wichita's license plate cameras.",
+   "text": "Judge William Woolley dismissed a lawsuit against a network of approximately 200 cameras, which captures about 1 million plate images each month. He found no reasonable expectation of privacy in a license plate on a public road. Why it matters here: KCUR reports that more than two dozen cities in the Kansas City area bought Flock cameras. The Kansas Supreme Court has not ruled on plate readers, and the plaintiff's lawyers will appeal.",
+   "sources": [
+    [
+     "KCUR",
+     "https://www.kcur.org/politics-elections-and-government/2026-12-27/kansas-judge-oks-wichitas-use-of-license-plate-readers-but-the-legal-fight-isnt-over"
+    ]
+   ]
+  },
+  {
+   "headline": "The federal hemp ban confuses stores and states.",
+   "text": "At least 10 states tried to protect the industry or said that they would not enforce the ban, which took effect on December 11. Why it matters here: Missouri is not one of the states that the report names. Missouri law regulates intoxicating hemp products the same as marijuana, and the attorney general has the primary power to enforce it.",
+   "sources": [
+    [
+     "Kansas Reflector",
+     "https://kansasreflector.com/2026/12/26/repub/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/"
+    ],
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/24/why-missouri-is-keeping-its-marijuana-license-caps-in-place/"
+    ]
+   ]
+  },
+  {
+   "headline": "The airport expects more holiday passengers than last year.",
+   "text": "Kansas City International projects 6.3% more passengers through January 3, and it expected Sunday to be as busy as Saturday. Why it matters here: drivers who collect a passenger can wait in the cell phone lot until the passenger is at the curb with their bags.",
+   "sources": [
+    [
+     "FOX4",
+     "https://fox4kc.com/news/holiday-rush-continues-at-kansas-city-international-airport-after-christmas/"
+    ]
+   ]
+  },
+  {
+   "headline": "A Northland cinema reports hundreds of sold-out shows.",
+   "text": "Screenland Armour in North Kansas City says that it had more sold-out shows this year than in its owner's 15 years there. The US box office passed $10 billion for the first time since 2019. Why it matters here: the growth reached a small local theater.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/northland-theatre-sees-busy-year-as-u-s-box-office-surpasses-10b-for-first-time-since-2019"
+    ]
+   ]
+  }
+ ]
+}
