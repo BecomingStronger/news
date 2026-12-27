@@ -1,6 +1,6 @@
 # The Base Rate Times
 
-The pages of The Base Rate Times, a daily news page: https://becomingstronger.github.io/news/.
+The pages of The Base Rate Times, a daily news page: https://becomingstronger.io/news/.
 
 A script writes each file of this folder from the data in `data/`. A change that a person makes here by hand
 is lost at the next run.
