@@ -1,0 +1,295 @@
+{
+ "schema": 1,
+ "day": "2026-12-28",
+ "verified": "2026-12-28 14:37 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "14:37",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "The United States strikes a military shipyard in Havana",
+   "text": [
+    "Trump said that the strike on Monday destroyed a military facility and naval shipyard in the Port of Havana, to end Cuba's \"offensive drone and missile program.\" Cuban President Miguel Díaz-Canel denied that his country has offensive weapons and said that one person was wounded. Cuba cut its remaining diplomatic ties and ordered American diplomats out of Havana, but it made no immediate move to retaliate. Senate Minority Leader Chuck Schumer said that Congress was not consulted. Democrats plan war powers resolutions and limits on funds after they take the majority in January."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Why has the US struck Cuba and what do we know so far?",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Here’s what to know about the US military strikes on Cuba",
+     "url": "https://apnews.com/article/us-cuba-attack-trump-what-to-know",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Trump Announces Precision U.S. Missile Strike on Cuba",
+     "url": "https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "High",
+   "divergence_text": "AP says that it \"wasn't clear\" whether Cuba has such a program. Breitbart presents the program as fact, cites a US intelligence assessment, and uses the words \"Communist dictatorship.\" Its headline says \"missile strike,\" but its text says 32 precision-guided bombs.",
+   "market": {
+    "text": "[US x Cuba diplomatic meeting by January 31, 2027?](https://polymarket.com/event/us-x-cuba-diplomatic-meeting-byptptpt-20261201/us-x-cuba-diplomatic-meeting-by-january-31-2027) on Polymarket: 37.5% (+13 points in 24 h, +14.5 in 7 d).",
+    "question": "US x Cuba diplomatic meeting by January 31, 2027?",
+    "url": "https://polymarket.com/event/us-x-cuba-diplomatic-meeting-byptptpt-20261201/us-x-cuba-diplomatic-meeting-by-january-31-2027",
+    "venue": "Polymarket",
+    "percent": 37.5,
+    "change": "+13 points in 24 h, +14.5 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The BBC says that the extent of the damage is unclear. Trump and Hegseth shared images of drones but gave no details about when the pictures were taken."
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/us-cuba-attack-trump-what-to-know"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Trump refuses to sign the chip export bill, but lets it become law",
+   "text": [
+    "Trump said on Sunday that the Export Controls Modernization Act is \"not necessary\" and does \"serious damage\" to the relationship with China. Three days earlier he told NBC News that he would sign it. Congress passed the bill unanimously, so without a veto by January 1 it becomes law. It restricts the sale of chip manufacturing equipment to China and other countries that are considered adversaries. China's foreign ministry said that the legislation would \"disrupt the international economic and trade order.\""
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+     "lean": "Center"
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Report: WH Warns Chip Bill Could Lead to World War III",
+     "url": "https://www.newsmax.com/newsfront/donald-trump-warning-chip-bill/2026/12/27/id/1280823",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "NBC News puts the reversal first, and the BBC puts the refusal first. The Newsmax headline leads with the White House's warning. The Newsmax article was not readable, so this comparison uses only its headline.",
+   "market": {
+    "text": "[China Chip Manufacturing Export Restrictions become law by June 30, 2027?](https://polymarket.com/event/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt/china-chip-manufacturing-export-restrictions-become-law-by-june-30-2027) on Polymarket: 94.2% (-0.9 points in 24 h, +35.2 in 7 d).",
+    "question": "China Chip Manufacturing Export Restrictions become law by June 30, 2027?",
+    "url": "https://polymarket.com/event/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt/china-chip-manufacturing-export-restrictions-become-law-by-june-30-2027",
+    "venue": "Polymarket",
+    "percent": 94.2,
+    "change": "-0.9 points in 24 h, +35.2 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "In the same post, Trump appeared to call Taiwan a part of China. Taiwan's foreign ministry answered, \"Taiwan is Taiwan.\" That sentence can have a longer effect than the missing signature, which changes nothing in the law."
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    ],
+    [
+     "S. 6088",
+     "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Iran rejects a written request for direct talks",
+   "text": [
+    "Vice President Vance and Treasury Secretary Bessent asked Iran for direct contact \"within days,\" in a message dated December 5 that Axios obtained. The message ruled out \"immediate, upfront relief on the sanctions or blockade.\" Iran's foreign ministry spokesman said on Monday that Iran will not negotiate until the sanctions and the blockade are lifted and the war ends on \"all fronts.\""
+   ],
+   "frames": [
+    {
+     "outlet": "Axios",
+     "headline": "Scoop: Vance and Bessent told Iran direct talks needed 'to avoid escalation'",
+     "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Daily Caller",
+     "headline": "Iran Rejects Direct Talks With Vance, Bessent After They Sent Country A WhatsApp Number",
+     "url": "https://dailycaller.com/2026/12/28/iran-demands-vance-bessent-direct-talks-message-whatsapp-number",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Vance, Bessent Sent Iran Secret Letter Urging Direct Talks ‘Within Days’ to Avoid Escalation",
+     "url": "https://www.breitbart.com/politics/2026/12/27/vance-bessent-sent-iran-secret-letter-urging-direct-talks-avoid-escalation/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "The three articles use the one document that Axios obtained. The Daily Caller is the only one of the three with Monday's refusal, because the other two are from Sunday.",
+   "market": {
+    "text": "[US x Iran effective ceasefire continues through January 8, 2027?](https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130) on Polymarket: 73.5% (-1 point in 24 h, +10 in 7 d).",
+    "question": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130",
+    "venue": "Polymarket",
+    "percent": 73.5,
+    "change": "-1 point in 24 h, +10 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "Iranian sources disagree. The Fars agency said that Iran \"ignored the letter,\" but the spokesman said that Iran answered with its earlier terms."
+    }
+   ],
+   "sources": [
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+    ],
+    [
+     "The Daily Caller",
+     "https://dailycaller.com/2026/12/28/iran-demands-vance-bessent-direct-talks-message-whatsapp-number"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/27/vance-bessent-sent-iran-secret-letter-urging-direct-talks-avoid-escalation/"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The student movement's candidate wins the presidency of Serbia",
+   "text": [
+    "Radomir Saicic won 84.7% of the ballots in a near-complete official tally, two months after the movement removed the government of Aleksandar Vucic. Vucic's party boycotted the vote, and the pollster CRTA put turnout at 33.2%. Officials have not ruled out sabotage in the December 12 blast at an explosives factory, which killed 20 people, and Russia denies involvement."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Serbia blames Russia for arms factory explosion by June 30, 2027?](https://polymarket.com/event/serbia-blames-arms-factory-explosion-on-russia-byptptpt) on Polymarket: 25% (+0.5 points in 24 h, -4.5 in 7 d).",
+    "question": "Serbia blames Russia for arms factory explosion by June 30, 2027?",
+    "url": "https://polymarket.com/event/serbia-blames-arms-factory-explosion-on-russia-byptptpt",
+    "venue": "Polymarket",
+    "percent": 25.0,
+    "change": "+0.5 points in 24 h, -4.5 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/serbia-election-president-students-vucic-99d4d34c95b6f22140acd264265b77ca"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Putin confirms that a Russian missile entered Finland",
+   "text": [
+    "Putin blamed a \"technical malfunction\" for the cruise missile that Finnish fighter jets shot down last week, and he promised an investigation. Finnish President Alexander Stubb said that Finland will \"shortly decide on further measures\" with its partners in the EU and NATO. A Finnish commander said that it was believed to be the first time since World War II that Finland opened fire on a hostile target within its borders."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Jackson County's new leaders take office on Friday with a budget problem.",
+   "text": "At least five departments have no director, and these include assessment, collections and finance. The new Legislature has until January 31 to approve the 2027 budget. The prosecutor's office was told to cut nearly a third of its budget. Why it matters here: the county will mail new property assessment notices in a few months, and the assessment department is one of the five.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/28/staffing-vacancies-budget-crisis-looming-assessments-whats-awaiting-jackson-countys-new-leaders/"
+    ]
+   ]
+  },
+  {
+   "headline": "A Missouri senator wants Medicaid work rules in the state constitution.",
+   "text": "Senator Brad Hudson's plan would go to voters in November 2028, but Amendment 6 first requires 80% support in the Missouri House and Senate. Why it matters here: the federal work rules start in Missouri on January 1 in any case. The state turned down an offer to delay coverage denials.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/28/plan-to-put-medicaid-work-requirements-in-missouri-constitution-could-test-amendment-6/"
+    ]
+   ]
+  },
+  {
+   "headline": "New state laws start on January 1.",
+   "text": "In Missouri, qualifying health plans that are issued or renewed from that date must cover up to a year's supply of birth control at one time. In Kansas, drivers can get a $60 fine for an obstructed license plate. Why it matters here: before January 1, Kansas officers gave only warnings for plates.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/new-laws-coming-to-kansas-and-missouri-in-2027-what-residents-should-know"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas City, Kansas, moves its high school boundaries one year early.",
+   "text": "The changes start in the 2027-28 school year. Schlagle would grow from 788 to 961 students, and Wyandotte would decrease from 1,764 to 1,490. Why it matters here: the shift affects 216 juniors, who can stay at their school for their senior year.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/28/high-school-attendance-boundaries-change-kck/"
+    ]
+   ]
+  },
+  {
+   "headline": "WaterOne customers must set up automatic payment again.",
+   "text": "Accounts and payment settings did not move to the utility's new portal. Why it matters here: Johnson County customers who do nothing can have an unpaid bill. WaterOne says that it will not charge late fees or stop service because of the change.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/johnson-county/waterone-launches-new-customer-portal-existing-auto-pay-accounts-must-be-reset-or-bills-may-go-unpaid"
+    ]
+   ]
+  }
+ ]
+}
