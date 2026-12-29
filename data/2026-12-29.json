@@ -1,0 +1,328 @@
+{
+ "schema": 1,
+ "day": "2026-12-29",
+ "verified": "2026-12-29 07:40 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:40",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Experts question the evidence for a Cuban drone threat",
+   "text": [
+    "One day after the US strike on a Havana shipyard, weapons experts told AP and the BBC that the drones in the images from the Trump administration look crude. One analyst said that they were unlikely to reach the United States but could threaten Guantanamo Bay. The UN Security Council holds an emergency meeting on Tuesday, which China and Russia called. Democrats take control of Congress on January 3 and promise war powers resolutions. In April, the Senate blocked a similar resolution on Cuba, 51-47."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones",
+     "url": "https://apnews.com/article/cuba-drones-military-pentagon-trump-73cf69a21ae3bad1cfb95375d74a3c40",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Newsmax",
+     "headline": "Experts Question Evidence of Cuban Drone Threat",
+     "url": "https://www.newsmax.com/newsfront/cuba-drones-threat/2026/12/28/id/1280954",
+     "lean": "Right"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Images from Havana Show Limited Damage of Trump Cuba Strike",
+     "url": "https://www.breitbart.com/national-security/2026/12/28/images-havana-show-limited-damage-trump-cuba-strike/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "on the evidence, which is unusual for this story. AP quotes Elliott Abrams, an envoy from the first Trump administration, who finds the claim \"hard to believe.\" Breitbart reports limited damage around the site, but it prints the administration's statement about the drones with no outside expert. The Newsmax article was not readable, so only its headline counts here.",
+   "market": {
+    "text": "[Congress passes Cuba War Powers Resolution by January 31, 2027?](https://polymarket.com/event/congress-passes-cuba-war-powers-resolution-by/congress-passes-cuba-war-powers-resolution-by-january-31-2027) on Polymarket: 64% (a new market: no change data yet).",
+    "question": "Congress passes Cuba War Powers Resolution by January 31, 2027?",
+    "url": "https://polymarket.com/event/congress-passes-cuba-war-powers-resolution-by/congress-passes-cuba-war-powers-resolution-by-january-31-2027",
+    "venue": "Polymarket",
+    "percent": 64.0,
+    "change": "a new market: no change data yet",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "Trump called the weapons a \"direct threat.\" The BBC reports that he also conceded that the US had no indication of a Cuban plan to use them in the short term."
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/cuba-drones-military-pentagon-trump-73cf69a21ae3bad1cfb95375d74a3c40"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/national-security/2026/12/28/images-havana-show-limited-damage-trump-cuba-strike/"
+    ],
+    [
+     "The Washington Post",
+     "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/congress-cuba-democrats-push-back-da87cb60597ba79caf5ae149faf7d02a"
+    ],
+    [
+     "The Blaze",
+     "https://www.theblaze.com/news/trump-war-machine-democrats-cuba"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Taiwan rejects Trump's suggestion that it is part of China",
+   "text": [
+    "Taiwan's foreign ministry said on Tuesday that Trump's \"wrongful remarks\" do not help the two sides keep their lead in the semiconductor supply chain. On Sunday, Trump wrote that \"almost all Chips are made in China (Taiwan!)\" in his post against the export control bill. US policy acknowledges Beijing's position that Taiwan is part of China but does not explicitly endorse it. Asked about the words, a Chinese spokesperson said, \"There is only one China in the world, and Taiwan is part of China.\""
+   ],
+   "frames": [
+    {
+     "outlet": "The Hill",
+     "headline": "Taiwan asserts autonomy after Trump refers to island as ‘China’",
+     "url": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
+     "url": "https://apnews.com/article/taiwan-us-china-trump-remarks-ai-semiconductor-473b93072343e4cb53fab243d1a4800e",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Taiwan Challenges Trump After He Calls It Part of China in Post Opposing Export Controls on AI Chips",
+     "url": "https://www.breitbart.com/asia/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "AP asks whether the US government is shifting its position on the island. Breitbart gives much of its space to Trump's argument about farm sales to China, and it also quotes Taiwan's statement that the two \"are not subordinate to each other.\"",
+   "market": {
+    "text": "[Will China blockade Taiwan by December 31, 2027?](https://polymarket.com/event/will-china-blockade-taiwan-by-in-2026/will-china-blockade-taiwan-by-december-31-2027) on Polymarket: 13.5% (-0.5 points in 24 h, +3 in 7 d).",
+    "question": "Will China blockade Taiwan by December 31, 2027?",
+    "url": "https://polymarket.com/event/will-china-blockade-taiwan-by-in-2026/will-china-blockade-taiwan-by-december-31-2027",
+    "venue": "Polymarket",
+    "percent": 13.5,
+    "change": "-0.5 points in 24 h, +3 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The State Department said this month that policy toward Taiwan is unchanged. That statement came before Sunday's post."
+    }
+   ],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/taiwan-us-china-trump-remarks-ai-semiconductor-473b93072343e4cb53fab243d1a4800e"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/asia/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Putin's near-apology to Finland meets doubt, and Poland disputes his other claim",
+   "text": [
+    "Putin accepted \"responsibility\" for the Kh-101 cruise missile that Finland shot down on December 23, and he blamed a \"technical malfunction.\" Finnish President Alexander Stubb said that Putin apologized. Putin also said that a drone found in Poland was not Russian. On Tuesday, Polish Prime Minister Donald Tusk showed photographs of the wreck and identified it as a Russian Geran-5 with a warhead."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Putin admits Russian cruise missile entered Finnish airspace",
+     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+     "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+     "lean": "Left"
+    },
+    {
+     "outlet": "The Washington Times",
+     "headline": "Putin admits Russian missile crossed into Finland last week in an 'unintentional' incident",
+     "url": "https://www.washingtontimes.com/news/2026/dec/28/putin-admits-russian-missile-crossed-finland-last-week-unintentional/",
+     "lean": "Lean Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The Guardian asks whether the incursion was an accident. It quotes a missile expert who says that the low speed, high altitude and straight path \"suggest deliberate programming.\" The Washington Times reports that Russia tried to shoot down its own missile and failed, a detail that supports the accident account.",
+   "market": {
+    "text": "[Russia military action against an EU country by December 31, 2027?](https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt/russia-military-action-against-an-eu-country-by-december-31-2027) on Polymarket: 40.5% (+2.5 points in 7 d).",
+    "question": "Russia military action against an EU country by December 31, 2027?",
+    "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt/russia-military-action-against-an-eu-country-by-december-31-2027",
+    "venue": "Polymarket",
+    "percent": 40.5,
+    "change": "+2.5 points in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c9m223jg817po"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/28/putin-admits-russian-missile-crossed-finland-last-week-unintentional/"
+    ],
+    [
+     "Bloomberg",
+     "https://www.bloomberg.com/news/articles/2026-12-29/poland-says-crashed-drone-is-russian-rejecting-putin-s-claim"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Russia and Ukraine prepare to exchange 700 prisoners each",
+   "text": [
+    "The exchange is planned for Wednesday, and a Russian official said that it will continue into Thursday. A New Year's truce is planned from December 31 to January 2, but Zelenskyy warned that Russia could first attack with about 70 missiles. Russian strikes on Zaporizhzhia killed three people on Tuesday."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Russia x Ukraine major prisoner exchange by December 31, 2026?](https://polymarket.com/event/russia-x-ukraine-major-prisoner-exchange-by-20261216/russia-x-ukraine-major-prisoner-exchange-by-december-31-2026-20261216) on Polymarket: 93% (+68.5 points in 24 h, +32 in 7 d).",
+    "question": "Russia x Ukraine major prisoner exchange by December 31, 2026?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-major-prisoner-exchange-by-20261216/russia-x-ukraine-major-prisoner-exchange-by-december-31-2026-20261216",
+    "venue": "Polymarket",
+    "percent": 93.0,
+    "change": "+68.5 points in 24 h, +32 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The US military destroys an Iranian sea drone near the Strait of Hormuz",
+   "text": [
+    "US Central Command said that an aircraft struck the unmanned vessel on Monday because it was suspected of an attempt to lay mines. It said that Iran's Revolutionary Guard launched the drone from the country's central coast. The Hill's report gives only the US military's account."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[US x Iran effective ceasefire continues through January 8, 2027?](https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130) on Polymarket: 76.5% (+3 points in 24 h, +12 in 7 d).",
+    "question": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130",
+    "venue": "Polymarket",
+    "percent": 76.5,
+    "change": "+3 points in 24 h, +12 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/28/u-s-forces-destroy-irgc-sea-drone-suspected-laying-mines-strait-hormuz/"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Kansans can file new unemployment claims by phone.",
+   "text": "The state system went offline on December 8 because of an AI-driven cyberattack. Staff access is restored. Full public access is not, and there is no estimated date for it. Why it matters here: new claims go to 785-575-1460 or 1-800-292-6333. The agency asks people with questions about existing claims to wait before they call.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas-unemployment-claims-can-now-be-filed-by-phone-after-ai-driven-cyberattack"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas City has found one lead water line so far.",
+   "text": "The line is in the Lykins neighborhood, and tests detected no lead in its water. KC Water still has 21,684 lines of unknown material. Why it matters here: 70,000 letters went out this month to homes with a galvanized or unknown line, and residents can report their pipe material on the utility's website. The utility must give regulators its plan by November 2027.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/29/kc-water-looking-to-replace-lead-pipes-finding-very-few/"
+    ]
+   ]
+  },
+  {
+   "headline": "Delivery drones come to more of the metro.",
+   "text": "Amazon started service last week from 4001 E. 149th Street, for customers within 7.5 miles, which includes parts of Leawood. Wing and DoorDash plan a Kansas City service in 2027. Why it matters here: a local driver told KCUR that drones could take the small orders that new drivers start with.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/amazon-prime-air-launches-second-drone-delivery-point-in-kansas-city"
+    ],
+    [
+     "KCUR",
+     "https://www.kcur.org/news/2026-12-29/kansas-city-drone-delivery-wing-doordash-privacy-convenience-noise"
+    ]
+   ]
+  },
+  {
+   "headline": "Two Missouri senators want to end statewide school ratings by test score.",
+   "text": "Jill Carter, a Republican from Granby, and Maggie Nurrenbern, a Democrat from Kansas City, filed identical bills. Districts would choose their own measures. Why it matters here: the state gave schools their first A-F grades this month, and federal law still requires the tests.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2026/12/29/missouri-lawmakers-propose-changes-to-school-testing-and-accountability/"
+    ]
+   ]
+  },
+  {
+   "headline": "The FAA investigates a near collision over Kansas City.",
+   "text": "On Sunday, a private Cessna jet descended without authorization from air traffic control and conflicted with a Delta flight that carried 106 customers. Why it matters here: the two aircraft landed safely, but the FAA has not said how close they came.",
+   "sources": [
+    [
+     "FOX4 KC",
+     "https://fox4kc.com/news/faa-investigating-near-mid-air-collision-over-kansas-city-airspace/"
+    ]
+   ]
+  }
+ ]
+}
