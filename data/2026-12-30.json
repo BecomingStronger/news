@@ -1,0 +1,345 @@
+{
+ "schema": 1,
+ "day": "2026-12-30",
+ "verified": "2026-12-30 07:37 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "07:37",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "The US defends its Cuba strikes at the UN, and Trump reports talks with Havana",
+   "text": [
+    "Russia, China and France condemned the strikes at Tuesday's emergency meeting of the Security Council. The United Kingdom said that it could not support them, and Secretary-General António Guterres said that they violated international law. US Ambassador Mike Waltz said that Trump was \"damn right\" to give the order. Trump said that Secretary of State Marco Rubio has \"extremely good talks\" with the Cuban government, and he has not ruled out further military action."
+   ],
+   "frames": [
+    {
+     "outlet": "The Hill",
+     "headline": "Waltz defends ‘damn right’ Cuba strikes to skeptical UN",
+     "url": "https://thehill.com/homenews/administration/6306290-waltz-defends-trump-cuba-strikes/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN – video",
+     "url": "https://www.theguardian.com/world/video/2026/dec/29/video-mike-waltz-un-cuba-attack-trump",
+     "lean": "Left"
+    },
+    {
+     "outlet": "The Daily Wire",
+     "headline": "Mike Waltz Goes Scorched Earth On Cuba’s Defenders At UN",
+     "url": "https://www.dailywire.com/news/mike-waltz-goes-scorched-earth-on-cubas-defenders-at-un",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "High",
+   "divergence_text": "The Hill gives the positions of the Council members and the Cuban ambassador's denial. The Daily Wire builds its story on Waltz's reply to one critic, the Columbia University professor Jeffrey Sachs, and does not name the allies that objected.",
+   "market": {
+    "text": "[Congress passes Cuba War Powers Resolution by January 31, 2027?](https://polymarket.com/event/congress-passes-cuba-war-powers-resolution-by/congress-passes-cuba-war-powers-resolution-by-january-31-2027) on Polymarket: 67.5% (+1.5 points in 24 h).",
+    "question": "Congress passes Cuba War Powers Resolution by January 31, 2027?",
+    "url": "https://polymarket.com/event/congress-passes-cuba-war-powers-resolution-by/congress-passes-cuba-war-powers-resolution-by-january-31-2027",
+    "venue": "Polymarket",
+    "percent": 67.5,
+    "change": "+1.5 points in 24 h",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The BBC reports that Waltz offered no new evidence. Trump said that not everything known by Washington is public, so the central claim about the weapons stays untested."
+    }
+   ],
+   "sources": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6306290-waltz-defends-trump-cuba-strikes/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+    ],
+    [
+     "The Daily Wire",
+     "https://www.dailywire.com/news/mike-waltz-goes-scorched-earth-on-cubas-defenders-at-un"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Russia strikes Ukraine hours before a truce, as a large prisoner exchange starts",
+   "text": [
+    "President Volodymyr Zelensky said that Russia launched 55 missiles and nearly 350 drones overnight. The Guardian cites preliminary reports of eight deaths across Ukraine. Russian officials said that a Ukrainian drone strike killed 10 people in Lgov, in the Kursk region. The truce starts at 4 p.m. ET on Wednesday and lasts 48 hours. The two sides are exchanging 1,400 prisoners over two days, the final part of the largest swap of the war."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+     "lean": "Center"
+    },
+    {
+     "outlet": "NBC News",
+     "headline": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
+     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+     "lean": "Left"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Russia, Ukraine to Swap 1,400 Prisoners This Week with Ceasefire Set for New Year's Eve",
+     "url": "https://www.breitbart.com/politics/2026/12/29/russia-ukraine-to-swap-1400-prisoners-this-week-with-ceasefire-set-for-new-years-eve/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The BBC headline gives the two sides equal weight, and The Guardian's headline names only the attack on Ukraine. Breitbart leads with Trump's announcement of the exchange and does not report the overnight attack.",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by March 31, 2027?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027) on Polymarket: 9.5% (-1 point in 24 h, -6 in 7 d).",
+    "question": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 9.5,
+    "change": "-1 point in 24 h, -6 in 7 d",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "NBC News reports that the Christmas truce \"largely held\", with strikes immediately before and after it. A calm 48 hours would not show progress toward a longer ceasefire."
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2026/12/29/russia-ukraine-to-swap-1400-prisoners-this-week-with-ceasefire-set-for-new-years-eve/"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "A hacker steals code for two Gemini 4 models from Google",
+   "text": [
+    "Google said on Tuesday that an attacker entered a cloud testing environment on December 24 and 25 through a vulnerability that involved an employee credential. The attacker copied code for Gemini 4 Hydrogen and Gemini 4 Carbon, which are both publicly available. Google reports no sign of access to customer data or to unreleased models. It is working with law enforcement to identify the attacker."
+   ],
+   "frames": [
+    {
+     "outlet": "AP",
+     "headline": "A hacker steals Gemini 4 AI code in Christmas intrusion, Google says",
+     "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "DW",
+     "headline": "Google's Gemini AI code stolen by unknown hacker",
+     "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Daily Caller",
+     "headline": "REPORT: FBI Investigating Hacking Theft Of Proprietary Code From Google’s Gemini AI",
+     "url": "https://dailycaller.com/2026/12/29/hacker-google-employee-credentials-steal-gemini-ai-code",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "lean": "Not rated"
+    }
+   ],
+   "divergence": "Low",
+   "divergence_text": "on the facts. The difference is in the open question: DW and The Daily Caller say that Google did not make clear what was taken, and AP does not raise the subject of model weights.",
+   "market": {
+    "text": "[Google confirms Gemini model weights stolen by January 31, 2027?](https://polymarket.com/event/google-confirms-gemini-model-weights-stolen-by/google-confirms-gemini-model-weights-stolen-by-january-31-2027) on Polymarket: 23.5% (a new market: no change data yet). Thin market.",
+    "question": "Google confirms Gemini model weights stolen by January 31, 2027?",
+    "url": "https://polymarket.com/event/google-confirms-gemini-model-weights-stolen-by/google-confirms-gemini-model-weights-stolen-by-january-31-2027",
+    "venue": "Polymarket",
+    "percent": 23.5,
+    "change": "a new market: no change data yet",
+    "thin": true
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "\"Code\" and \"weights\" are different things. DW reports that with the weights, a hacker could potentially remove an AI's safety guardrails. The present reports do not show that this occurred."
+    }
+   ],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827"
+    ],
+    [
+     "The Daily Caller",
+     "https://dailycaller.com/2026/12/29/hacker-google-employee-credentials-steal-gemini-ai-code"
+    ],
+    [
+     "BleepingComputer",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "A judge finds that paid early access to Trump's posts is likely unconstitutional",
+   "text": [
+    "Truth API charges subscribers up to $100,000 a month for faster access to posts on Truth Social, which include the president's announcements. Judge J. Paul Oetken ruled on Tuesday that the service likely violates the First and Fifth Amendments, but he has not issued an order against it, and more arguments are due by January 15. The White House said that it will appeal."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Courts block Trump's $100,000 Truth Social early access plan by March 31, 2027?](https://polymarket.com/event/courts-block-trumps-100000-truth-social-early-access-plan-by-october-31/courts-block-trumps-100000-truth-social-early-access-plan-by-march-31-2027) on Polymarket: 67.5% (a new market: no change data yet).",
+    "question": "Courts block Trump's $100,000 Truth Social early access plan by March 31, 2027?",
+    "url": "https://polymarket.com/event/courts-block-trumps-100000-truth-social-early-access-plan-by-october-31/courts-block-trumps-100000-truth-social-early-access-plan-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 67.5,
+    "change": "a new market: no change data yet",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/trump-media-lawsuit-truth-social-access-68b02853967c3d9ce7179a49639e3c48"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/29/judge-blocks-trumps-sale-truth-social-access-100000/"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "US measles cases come near 10,000 for the year",
+   "text": [
+    "The Centers for Disease Control and Prevention counted 9,934 confirmed cases and 23 deaths as of December 28. People who were unvaccinated or whose status was unknown made up 97% of the cases. The country lost its measles elimination status in November."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Will there be at least 10000 measles cases in the U.S. in 2026?](https://polymarket.com/event/measles-cases-in-us-in-2026/will-there-be-at-least-10000-measles-cases-in-the-us-in-2026-418-668-617-245-787-217) on Polymarket: 1.5% (-71.5 points in 24 h, -81.6 in 7 d).",
+    "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+    "url": "https://polymarket.com/event/measles-cases-in-us-in-2026/will-there-be-at-least-10000-measles-cases-in-the-us-in-2026-418-668-617-245-787-217",
+    "venue": "Polymarket",
+    "percent": 1.5,
+    "change": "-71.5 points in 24 h, -81.6 in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "AP",
+     "https://apnews.com/article/measles-mmr-cdc-measles-elimination-d48665df8551fb851984aa677027004a"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/health/us-sees-nearly-10000-measles-cases-2026-reports-all-but-5-states"
+    ],
+    [
+     "The Washington Times",
+     "https://www.washingtontimes.com/news/2026/dec/29/us-cases-measles-surges-toward-10000/"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Missouri's minimum wage stays at $15 an hour.",
+   "text": "Voters approved automatic increases for inflation in 2024, and a law signed in July 2025 repealed them. Why it matters here: an advocacy group says that nearly half a million workers would have received a raise on January 1. Two bills filed in the state Senate would restore the adjustments and paid sick leave.",
+   "sources": [
+    [
+     "KCUR",
+     "https://www.kcur.org/news/2026-12-30/missouri-workers-minimum-wage"
+    ]
+   ]
+  },
+  {
+   "headline": "Two data center disputes reach a decision point.",
+   "text": "Leavenworth County commissioners are set to vote Wednesday morning on rezoning for Project Bluestem, a potential 1,000-acre site. The planning commission recommended a denial, and approval needs a 4-1 vote. On Tuesday, the De Soto City Council rejected a petition to block data centers there. Why it matters here: the De Soto petitioners say that they will look at every alternative.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/wyandotte-county/leavenworth-county-to-vote-wednesday-on-rezoning-for-project-bluestem-a-1-000-acre-data-center-site"
+    ],
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/johnson-county/city-of-de-soto-rejects-citizen-backed-petition-that-sought-to-block-data-center-development"
+    ]
+   ]
+  },
+  {
+   "headline": "Clinics offer free help with Missouri's new Medicaid rules.",
+   "text": "Some adults must show 80 hours of work, school or volunteer time each month in 2027, and they must renew every six months. Why it matters here: KC CARE, Samuel U Rodgers, University Health and Swope Health give free consultations.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri/kansas-city/stay-covered-kc-leaders-raise-awareness-about-missouris-medicaid-changes-in-2027"
+    ]
+   ]
+  },
+  {
+   "headline": "Data from the Kansas unemployment breach could lead to false tax returns.",
+   "text": "Kansas reported a breach that may have compromised residents' confidential data. Missouri officials say that they stopped the attackers before any theft. Why it matters here: an expert recommends a credit freeze, an early tax return and an IRS Identity Protection PIN.",
+   "sources": [
+    [
+     "FOX4 KC",
+     "https://fox4kc.com/news/expert-warns-stolen-information-could-lead-to-tax-fraud/"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas City cuts its list of property to sell from 86 sites to 37.",
+   "text": "The new list is mostly empty lots, and 28 of them are in the 3rd District. The total market value is about $13.1 million. Why it matters here: the City Council may take up the plan in January, while the city faces a $140.8 million budget shortfall.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/30/kc-slashes-list-of-surplus-properties-it-could-sell/"
+    ]
+   ]
+  },
+  {
+   "headline": "Wyandotte County names four finalists for county administrator.",
+   "text": "Why it matters here: residents can meet them at 4:45 p.m. on January 7 at 701 N. Seventh St. in Kansas City, Kansas.",
+   "sources": [
+    [
+     "The Beacon",
+     "https://thebeaconnews.org/stories/2026/12/29/wyandotte-county-administrator-finalists/"
+    ]
+   ]
+  }
+ ]
+}
