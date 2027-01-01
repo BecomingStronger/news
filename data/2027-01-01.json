@@ -1,0 +1,310 @@
+{
+ "schema": 1,
+ "day": "2027-01-01",
+ "verified": "2027-01-01 09:28 (pass)",
+ "checks": {
+  "passed": true,
+  "at": "09:28",
+  "dead_links": 0,
+  "second_reader": true
+ },
+ "stories": [
+  {
+   "n": 1,
+   "title": "Trump raises the tariff on Canadian cars to 35%",
+   "text": [
+    "President Trump signed a proclamation on Thursday that raises the tariff on Canadian passenger vehicles and core auto parts from 25% to 35%. For goods that qualify under the US-Mexico-Canada Agreement, the tariff applies only to the content that is not from the US. Prime Minister Mark Carney called the tariffs \"entirely unjustified\" and said that Canada \"will not hesitate to take appropriate actions.\" Trump also said that \"we'll probably make a deal with Canada.\""
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "url": "https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Trump Boosts Tariffs on Canadian Vehicle Imports to 35% from 25%",
+     "url": "https://www.breitbart.com/politics/2027/01/01/trump-boosts-tariffs-on-canadian-vehicle-imports-to-35-from-25/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "AP puts \"protectionist\" in its headline and links the tariff to higher costs for US consumers. Breitbart says that the president \"works to shield U.S. industry, workers and national security\", and it also gives Carney's objections.",
+   "market": null,
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "The BBC and Breitbart say that the tariff starts in a week. The White House fact sheet says that it starts within one week of a Federal Register notice from the Commerce Department, so the date depends on that notice. Trump threatened a rate of 50% in August."
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/politics/2027/01/01/trump-boosts-tariffs-on-canadian-vehicle-imports-to-35-from-25/"
+    ],
+    [
+     "White House fact sheet",
+     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Trump says that \"nothing imminent\" is planned against Iran",
+   "text": [
+    "Trump told reporters on Thursday night that Iran is \"misbehaving\" but that \"nothing imminent\" is planned. One day before, he met his national security team about new strikes, according to several US outlets. Iranian Foreign Minister Abbas Araghchi said that Iran is \"ready for war.\" Brent crude rose more than 6%, to almost $90 a barrel, on Thursday."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+     "lean": "Center"
+    },
+    {
+     "outlet": "The Hill",
+     "headline": "Trump says ‘nothing imminent’ planned for Iran, but they’re ‘misbehaving’",
+     "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+     "lean": "Center"
+    },
+    {
+     "outlet": "Washington Examiner",
+     "headline": "Trump says no ‘imminent’ strikes planned for Iran and won’t rule out ground troops in Cuba",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4849611/trump-no-imminent-strikes-planned-misbehaving-iran/",
+     "lean": "Lean Right"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+     "lean": "Left"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The BBC and The Guardian report that Araghchi spoke at a school in Minab where a strike in February killed 120 children. The Examiner does not mention the school, and it quotes an Iranian military threat of an \"immediate and unlimited response.\"",
+   "market": {
+    "text": "[US x Iran effective ceasefire continues through January 8, 2027?](https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261231) on Polymarket: 55.5% (a new market: no change data yet).",
+    "question": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261231",
+    "venue": "Polymarket",
+    "percent": 55.5,
+    "change": "a new market: no change data yet",
+    "thin": false
+   },
+   "notes": [
+    {
+     "label": "Epistemic note",
+     "text": "In the same remarks, Trump said \"I never talk about strikes\", so his denial is weak evidence about his plans."
+    }
+   ],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/white-house/4849611/trump-no-imminent-strikes-planned-misbehaving-iran/"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Russia and Ukraine accuse each other of breaking the New Year truce",
+   "text": [
+    "Ukraine's General Staff said on Friday that Russian attacks killed six people and wounded 15 after the truce started. It counted more than 5,700 Russian violations, and Russia's Defense Ministry counted more than 4,000 by Ukraine. Another 700 prisoners of war were released on Thursday. A third truce is planned for Orthodox Christmas."
+   ],
+   "frames": [
+    {
+     "outlet": "BBC",
+     "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+     "lean": "Center"
+    },
+    {
+     "outlet": "AP",
+     "headline": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "url": "https://apnews.com/article/russia-ukraine-war-new-year-ceasefire-kyiv-fb1f9355495cc735fd996a8810320e53",
+     "lean": "Lean Left"
+    },
+    {
+     "outlet": "Breitbart",
+     "headline": "Ukraine Ceasefire Monitoring Reports 'Activity at the Line of Contact' During Truce",
+     "url": "https://www.breitbart.com/europe/2027/01/01/ukraine-ceasefire-monitoring-reports-activity-at-the-line-of-contact/",
+     "lean": "Right"
+    }
+   ],
+   "divergence": "Medium",
+   "divergence_text": "The BBC leads with the prisoners and a truce that \"appears to be largely holding\", and AP leads with the deaths. Breitbart relies on the US military monitor, which reported no long-range strikes, and it credits Trump for the prisoner exchanges.",
+   "market": {
+    "text": "[Russia x Ukraine ceasefire by March 31, 2027?](https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027) on Polymarket: 10.5% (-3 points in 7 d).",
+    "question": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027",
+    "venue": "Polymarket",
+    "percent": 10.5,
+    "change": "-3 points in 7 d",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/russia-ukraine-war-new-year-ceasefire-kyiv-fb1f9355495cc735fd996a8810320e53"
+    ],
+    [
+     "Breitbart",
+     "https://www.breitbart.com/europe/2027/01/01/ukraine-ceasefire-monitoring-reports-activity-at-the-line-of-contact/"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Trump invokes a 1954 anti-communist law against supporters of Cuba's government",
+   "text": [
+    "A memorandum of December 31 tells the attorney general to determine whether the Communist Control Act can apply to people and organizations \"involved with the Communist Cuban regime.\" The text does not identify specific targets, and free speech experts told AP that this use of the law violates the First Amendment. Nico Perrino of the free speech organization FIRE wrote that the act \"is unconstitutional on its face.\""
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": {
+    "text": "[Congress passes Cuba War Powers Resolution by January 31, 2027?](https://polymarket.com/event/congress-passes-cuba-war-powers-resolution-by/congress-passes-cuba-war-powers-resolution-by-january-31-2027) on Polymarket: 78.5% (+6.5 points in 24 h).",
+    "question": "Congress passes Cuba War Powers Resolution by January 31, 2027?",
+    "url": "https://polymarket.com/event/congress-passes-cuba-war-powers-resolution-by/congress-passes-cuba-war-powers-resolution-by-january-31-2027",
+    "venue": "Polymarket",
+    "percent": 78.5,
+    "change": "+6.5 points in 24 h",
+    "thin": false
+   },
+   "notes": [],
+   "sources": [
+    [
+     "Memorandum",
+     "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/communist-control-act-trump-cuba-eisenhower-justice-department-9954894e75342f3194d89728a9243287"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Israeli strikes kill more than a dozen people in Gaza on New Year's Day",
+   "text": [
+    "Health officials told AP that the dead include seven members of one family, among them a 4-year-old boy. The count is 13 in the BBC report, at least 14 in AP and at least 17 in Al Jazeera. Israel's military said that it targeted Hamas militants and gave no details."
+   ],
+   "frames": [],
+   "divergence": "",
+   "divergence_text": "",
+   "market": null,
+   "notes": [],
+   "sources": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+    ],
+    [
+     "AP",
+     "https://apnews.com/article/israel-palestinians-gaza-hamas-strikes-3146a7e926615db6aff7d5af380fd843"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "headline": "Jackson County caps most home assessment increases at 8%.",
+   "text": "County Executive Phil LeVota signed the policy for 2027 and 2028 on Thursday, his second-to-last day in office. Why it matters here: Stacy Lake takes over on Friday afternoon and can rescind or replace the order. She did not comment on it. A lower assessment does not necessarily mean a lower tax bill, because school districts and cities could raise their rates. New construction and commercial property are not covered.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/missouri/kansas-city/jackson-county-implements-new-assessment-policy-capping-increases-at-8-in-2027-and-2028"
+    ]
+   ]
+  },
+  {
+   "headline": "Town House residents in Kansas City, Kansas, can stay for now.",
+   "text": "A hearing on Thursday gave the building's management until January 21 to correct unsafe conditions. The building has approximately 125 to 130 units. Why it matters here: a K-9 inspection comes within two weeks, and another extension is possible. A Kansas Legal Services attorney warned that tenants who stop paying rent could be evicted.",
+   "sources": [
+    [
+     "KSHB",
+     "https://www.kshb.com/news/local-news/kansas/wyandotte-county/kck-apartment-residents-avoid-jan-1-eviction-k-9-inspection-ordered"
+    ]
+   ]
+  },
+  {
+   "headline": "Kansas City was on track to end 2026 with fewer homicides than in 2025.",
+   "text": "On Thursday the count was 131, down 6% from the same point last year. Nonfatal shootings stood at 326, down 16%. Police cleared 82% of homicide cases, which Chief Doug Niemeier said would be a record. Why it matters here: Mayor Quinton Lucas expects more money in the next budget for license plate readers, drones and the real-time crime center.",
+   "sources": [
+    [
+     "KCUR",
+     "https://www.kcur.org/news/2026-12-31/kansas-city-2026-review-crime-homicides-shootings"
+    ]
+   ]
+  },
+  {
+   "headline": "A Missouri law raises the limit on birth control supplies to as much as one year.",
+   "text": "It covers many people with private insurance, and it applies to plans that already cover hormonal birth control that people take themselves. The old limits were 90 days, or 180 days for generics. Why it matters here: the law starts today, but it reaches each plan when that plan is issued, continued or renewed. Self-funded employer plans do not have to follow it.",
+   "sources": [
+    [
+     "KCTV5",
+     "https://www.kctv5.com/2026/12/29/many-missouri-can-soon-get-year-birth-control-once/"
+    ]
+   ]
+  },
+  {
+   "headline": "Missouri senators from the two parties file bills against strong kratom products.",
+   "text": "The bills would ban products with more than 800 parts per million of 7-OH, a compound with opioid-like effects. Why it matters here: the Republican bill could also expose people who possess some products to prosecution, and the Democratic sponsor opposes that.",
+   "sources": [
+    [
+     "Missouri Independent",
+     "https://missouriindependent.com/2027/01/01/missouri-weighs-kratom-restrictions-as-federal-7-oh-crackdown-begins/"
+    ]
+   ]
+  },
+  {
+   "headline": "A grocery store on Truman Road closes.",
+   "text": "Signs at the Save-A-Lot at 3821 E. Truman Rd. announced the closure, and employees believed that Thursday would be the last day. Why it matters here: the site has been a grocery store for decades.",
+   "sources": [
+    [
+     "Northeast News",
+     "https://northeastnews.net/pages/shelves-empty-as-truman-rd-grocery-prepares-to-close/"
+    ]
+   ]
+  }
+ ]
+}
